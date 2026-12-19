@@ -1,0 +1,3369 @@
+# Von hss_job_finder_browser geschrieben: Stellen von Seiten, die das Tool auf GitHub nicht abrufen kann,
+# auf dem eigenen Rechner in einem Browserfenster gelesen. Nicht von Hand ändern, der nächste Lauf überschreibt die Datei.
+source: Im Browser gelesen
+checked: '2026-12-19'
+keep_days: 21
+jobs:
+- title: Öffnen der Stellenanzeige für Programmsteuerung Städtebauförderung Lebendige Zentren
+  url: https://www.karriereportal-stellen.berlin.de/Programmsteuerung-Staedtebaufoerderung-Lebendige-Zentren-de-j71875.html
+  source: Berliner Karriereportal, Stadtentwicklung
+  country: Deutschland
+  place: Berlin
+  area: geo_urban
+  employer: Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen
+  details:
+    requirements:
+    - Master/Staatsexamen
+    level: Master
+    salary: TV-L E14
+    deadline: '2027-01-10'
+    weekly_hours: 39.4
+    evidence:
+      Master/Staatsexamen: 'schlossenes wissenschaftliches Hochschulstudium (Abschluss: Diplom-Universität oder Master) der Fachrichtungen Städtebau, Stad'
+      Hochschulabschluss: 'Ihr Profil Sie haben... Abgeschlossenes wissenschaftliches Hochschulstudium (Abschluss: Diplom-Universität oder Master) der Fachrichtun'
+    work:
+    - unbefristet
+    - Anstellung
+    start: '2027-03-01'
+    ad_language: de
+- title: DaF-Lehrkraft / Deutschlehrer (m/w/d) – Berlin
+  url: https://www.glassdoor.de/job-listing/daf-lehrkraft-deutschlehrer-mwd-berlin-schülerhilfe-JV_IC2622109_KO0,38_KE39,51.htm?jl=1010336218016
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Berlin
+  area: daf
+  employer: Schülerhilfe
+  details: {}
+- title: DaF-Lehrkraft / Deutschlehrer (m/w/d) – Hamburg
+  url: https://www.glassdoor.de/job-listing/daf-lehrkraft-deutschlehrer-mwd-hamburg-schülerhilfe-JV_IC2804376_KO0,39_KE40,52.htm?jl=1010336217956
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Hamburg
+  area: daf
+  employer: Schülerhilfe
+  details: {}
+- title: Deutsch-Trainer:in (DaF/DaZ) auf Honorarbasis – Stuttgart
+  url: https://www.glassdoor.de/job-listing/deutsch-trainer-in-daf-daz-auf-honorarbasis-stuttgart-deutschakademie-JV_IC2507190_KO0,53_KE54,69.htm?jl=1010324443111
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Stuttgart
+  area: daf
+  employer: DeutschAkademie
+  details:
+    salary: 30,00 € Pro Stunde
+    work:
+    - Honorar
+    hints:
+    - Honorar
+- title: Deutschlehrer (m/w/d) gesucht!
+  url: https://www.glassdoor.de/job-listing/deutschlehrer-mwd-gesucht-sprachschule-aktiv-düsseldorf-JV_IC2727242_KO0,25_KE26,55.htm?jl=1010343747716
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Düsseldorf
+  area: daf
+  employer: Sprachschule Aktiv Düsseldorf
+  details:
+    salary: 18,00 € - 35,00 € Pro Stunde
+    work:
+    - Honorar
+    hints:
+    - Honorar
+- title: Honorarlehrkraft (m/w/d) für Deutsch als Fremdsprache (DaF) gesucht
+  url: https://www.glassdoor.de/job-listing/honorarlehrkraft-mwd-für-deutsch-als-fremdsprache-daf-gesucht-barlingua-JV_IC2514770_KO0,61_KE62,71.htm?jl=1010344061294
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Jena
+  area: daf
+  employer: Barlingua
+  details:
+    salary: 45,00 € Pro Stunde
+    work:
+    - Honorar
+    hints:
+    - Honorar
+- title: Kursleitung DaZ/ DaF (m/w/d)
+  url: https://www.glassdoor.de/job-listing/kursleitung-daz-daf-mwd-akademie-für-pflegeberufe-und-management-gmbh-JV_IC2677376_KO0,23_KE24,69.htm?jl=1010339599966
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Wuppertal
+  area: daf
+  employer: apm
+  details: {}
+- title: Lehrer (m/w/d) DaZ/DaF für Firmencoaching in Lübeck
+  url: https://www.glassdoor.de/job-listing/lehrer-mwd-daz-daf-für-firmencoaching-in-lübeck-schülerhilfe-JV_IC2780233_KO0,47_KE48,60.htm?jl=1010341902956
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Hamberge
+  area: daf
+  employer: Schülerhilfe
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: w/d) DaZ/DaF für Firmencoaching in Lübeck Angefangenes oder abgeschlossenes Studium Deutsch als Fremdsprache oder in verwandten Studiengängen w
+    hints:
+    - Mehrere Orte
+    hum_q: fits
+- title: Lehrer (m/w/d) Deutsch als Fremdsprache in Düsseldorf-Flingern
+  url: https://www.glassdoor.de/job-listing/lehrer-mwd-deutsch-als-fremdsprache-in-düsseldorf-flingern-schülerhilfe-JV_IC2727242_KO0,58_KE59,71.htm?jl=1010336217879
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Düsseldorf
+  area: daf
+  employer: Schülerhilfe
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: h als Fremdsprache in Düsseldorf-Flingern Angefangenes oder abgeschlossenes Studium Deutsch als Fremdsprache oder in verwandten Studiengängen w
+    hum_q: fits
+- title: Lehrer (m/w/d) Deutsch als Fremdsprache in Hamburg-Tonndorf
+  url: https://www.glassdoor.de/job-listing/lehrer-mwd-deutsch-als-fremdsprache-in-hamburg-tonndorf-schülerhilfe-JV_IC2804376_KO0,55_KE56,68.htm?jl=1010336217842
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Hamburg
+  area: daf
+  employer: Schülerhilfe
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: tsch als Fremdsprache in Hamburg-Tonndorf Angefangenes oder abgeschlossenes Studium Deutsch als Fremdsprache oder in verwandten Studiengängen w
+    hum_q: fits
+- title: Lehrer (m/w/d) für Intensivkurse Deutsch als Fremdsprache in Hamburg-Tonndorf
+  url: https://www.glassdoor.de/job-listing/lehrer-mwd-für-intensivkurse-deutsch-als-fremdsprache-in-hamburg-tonndorf-schülerhilfe-JV_IC2804376_KO0,73_KE74,86.htm?jl=1010335974815
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Hamburg
+  area: daf
+  employer: Schülerhilfe
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: tsch als Fremdsprache in Hamburg-Tonndorf Angefangenes oder abgeschlossenes Studium Deutsch als Fremdsprache oder in verwandten Studiengängen w
+    hum_q: fits
+- title: Lehrkraft / Dozent (m/w/d) für Deutsch als Fremdsprache - Erfurt
+  url: https://www.glassdoor.de/job-listing/lehrkraft-dozent-mwd-für-deutsch-als-fremdsprache-erfurt-sbh-nord-JV_IC2837696_KO0,56_KE57,65.htm?jl=1010348155607
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Erfurt
+  area: daf
+  employer: SBH Nord
+  details: {}
+- title: Lehrkraft für Deutsch (DaF/DaZ) (m/w/d)
+  url: https://www.glassdoor.de/job-listing/lehrkraft-für-deutsch-daf-daz-mwd-iuvare-heimbetriebsges-mbh-JV_IC2665887_KO0,33_KE34,60.htm?jl=1010351844285
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Leese
+  area: daf
+  employer: Iuvare
+  details:
+    languages:
+    - Englisch (erwähnt)
+    salary: 20,00 € Pro Stunde
+- title: Lehrkraft mit BAMF-Zulassung für Integrations- und Berufssprachkurse (m/w/d)
+  url: https://www.glassdoor.de/job-listing/lehrkraft-mit-bamf-zulassung-für-integrations-und-berufssprachkurse-mwd-kolping-bildungswerk-JV_IC2775102_KO0,71_KE72,92.htm?jl=1009774844193
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Riedlingen
+  area: daf
+  employer: Kolping-Bildungswerk
+  details:
+    requirements:
+    - BAMF-Zulassung
+    evidence:
+      BAMF-Zulassung: Lehrkraft mit BAMF-Zulassung für Integrations- und Berufssprachkurse (m/w/d) Kolping Ber
+    hints:
+    - BAMF-Zulassung?
+- title: Lehrkräfte (m/w/d) für Präsenzunterricht DaF In Frankfurt am Main
+  url: https://www.glassdoor.de/job-listing/lehrkräfte-mwd-für-präsenzunterricht-daf-in-frankfurt-am-main-german-education-partners-gep-academy-JV_IC2632180_KO0,61_KE62,99.htm?jl=1010349363862
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Frankfurt am Main
+  area: daf
+  employer: GEP (Germany)
+  details:
+    work:
+    - Anstellung
+    - Honorar
+    hints:
+    - Honorar
+- title: Lehrkräfte für Deutsch als Fremdsprache
+  url: https://www.glassdoor.de/job-listing/lehrkräfte-für-deutsch-als-fremdsprache-activ-lernen-JV_IC5023222_KO0,39_KE40,52.htm?jl=1010352035208
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Köln
+  area: daf
+  employer: activ lernen
+  details:
+    salary: 27,00 € - 28,50 € Pro Stunde
+- title: Neueröffnung! Lehrer (m/w/d) Deutsch als Fremdsprache in Essen-Rüttenscheid
+  url: https://www.glassdoor.de/job-listing/neueröffnung-lehrer-mwd-deutsch-als-fremdsprache-in-essen-rüttenscheid-schülerhilfe-JV_IC2819807_KO0,70_KE71,83.htm?jl=1010336217942
+  source: Glassdoor, Deutsch als Fremdsprache
+  place: Essen
+  area: daf
+  employer: Schülerhilfe
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: ch als Fremdsprache in Essen-Rüttenscheid Angefangenes oder abgeschlossenes Studium Deutsch als Fremdsprache oder in verwandten Studiengängen w
+    hum_q: fits
+- title: Deutschlehrer / Lehrkraft für Deutsch (m/w/d)
+  url: https://www.glassdoor.de/job-listing/deutschlehrer-lehrkraft-für-deutsch-mwd-gemeinnützige-gesellschaft-für-soziale-dienste-daa-mbh-JV_IC2739589_KO0,39_KE40,94.htm?jl=1010290603525
+  source: Glassdoor, Germanistik
+  place: Ingolstadt
+  area: daf
+  employer: Gemeinnützige Gesellschaft für soziale Dienste
+  details:
+    salary: 4.325 € - 6.576 €
+    work:
+    - befristet
+- title: Deutschlehrer:innen DaF/DaZ in Festanstellung
+  url: https://www.glassdoor.de/job-listing/deutschlehrer-innen-daf-daz-in-festanstellung-did-deutsch-institut-JV_IC2622109_KO0,45_KE46,66.htm?jl=1009961029350
+  source: Glassdoor, Germanistik
+  place: Berlin
+  area: daf
+  employer: did deutsch-institut
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: Deutschlehrer:innen DaF/DaZ in Festanstellung Ein abgeschlossenes Studium (FH oder Bachelor) im Bereich DaF/DaZ oder. Frei nach dem M
+    work:
+    - Anstellung
+    hum_q: fits
+- title: Deutschlehrkraft (m/w/d) für DaF/DaZ auf Honorarbasis
+  url: https://www.glassdoor.de/job-listing/deutschlehrkraft-mwd-für-daf-daz-auf-honorarbasis-ariana-language-institute-übersetzungs-und-dolmetscherbüro-gmbh-JV_IC2800494_KO0,49_KE50,113.htm?jl=1010347824423
+  source: Glassdoor, Germanistik
+  place: Chemnitz
+  area: daf
+  employer: ARIANA Language Institute, Übersetzungs- und Dolmetscherbüro GmbH
+  details:
+    salary: 20,00 € - 25,00 € Pro Stunde
+    work:
+    - Honorar
+    hints:
+    - Honorar
+- title: Dozent (m/w/d) Deutsch als Fremdsprache/Zweitsprache
+  url: https://www.glassdoor.de/job-listing/dozent-mwd-deutsch-als-fremdsprache-zweitsprache-mitteldeutsches-institut-für-qualifikation-und-berufliche-rehabilitation-JV_IC2800494_KO0,48_KE49,121.htm?jl=1010331727008
+  source: Glassdoor, Germanistik
+  place: Chemnitz
+  area: daf
+  employer: Mitteldeutsches Institut für Qualifikation und berufliche Rehabilitation
+  details: {}
+- title: Dozent (m/w/d) für Deutsch als Fremdsprache
+  url: https://www.glassdoor.de/job-listing/dozent-mwd-für-deutsch-als-fremdsprache-sprachunion-JV_IC2800494_KO0,39_KE40,51.htm?jl=1010112034096
+  source: Glassdoor, Germanistik
+  place: Chemnitz
+  area: daf
+  employer: SprachUnion
+  details:
+    languages:
+    - Englisch (erwähnt)
+- title: Honorarkraft Sprachkurse (m/w/d)
+  url: https://www.glassdoor.de/job-listing/honorarkraft-sprachkurse-mwd-creative-change-ev-JV_IC4991724_KO0,28_KE29,47.htm?jl=1010298069557
+  source: Glassdoor, Germanistik
+  place: Offenbach am Main
+  area: daf
+  employer: Creative Change
+  details:
+    languages:
+    - Englisch (erwähnt)
+    - Ukrainisch (erwähnt)
+    - Arabisch (erwähnt)
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    - BAMF-Zulassung?
+    ad_language: de
+- title: Lehrkraft Deutsch als Fremdsprache/ DaF (w/m/d) | Secondary School
+  url: https://www.glassdoor.de/job-listing/lehrkraft-deutsch-als-fremdsprache-daf-wmd-secondary-school-berlin-metropolitan-school-JV_IC2622109_KO0,59_KE60,86.htm?jl=1010344122466
+  source: Glassdoor, Germanistik
+  place: Berlin
+  area: daf
+  employer: Berlin Metropolitan School
+  details:
+    languages:
+    - Englisch (erwähnt)
+- title: Lehrkraft für Deutsch (m/w/d)
+  url: https://www.glassdoor.de/job-listing/lehrkraft-für-deutsch-mwd-kolping-bildungswerk-JV_IC2684217_KO0,25_KE26,46.htm?jl=1010276135204
+  source: Glassdoor, Germanistik
+  place: Reutlingen
+  area: daf
+  employer: Kolping-Bildungswerk
+  details:
+    ad_language: de
+- title: Lehrkraft für Deutsch als Fremdsprache (DaF) (m/w/d) in Teilzeit
+  url: https://www.glassdoor.de/job-listing/lehrkraft-für-deutsch-als-fremdsprache-daf-mwd-in-teilzeit-frankenberg-gmbh-JV_IC2677853_KO0,58_KE59,75.htm?jl=1010313294427
+  source: Glassdoor, Germanistik
+  place: Würselen
+  area: daf
+  employer: Frankenberg & Cia
+  details: {}
+- title: Lehrkraft für Deutsch an den Kolping Schulen Sindelfingen (m/w/d)
+  url: https://www.glassdoor.de/job-listing/lehrkraft-für-deutsch-an-den-kolping-schulen-sindelfingen-mwd-kolping-bildungswerk-JV_IC2506790_KO0,61_KE62,82.htm?jl=1010314746949
+  source: Glassdoor, Germanistik
+  place: Sindelfingen
+  area: daf
+  employer: Kolping-Bildungswerk
+  details:
+    start: sofort
+- title: Lehrkraft für Online-Integrationskurse deutschlandweit (w/d/m) 100 % Homeoffice
+  url: https://www.glassdoor.de/job-listing/lehrkraft-für-online-integrationskurse-deutschlandweit-wdm-100-homeoffice-düs-eckert-JV_KO0,73_KE74,84.htm?jl=1010290774841
+  source: Glassdoor, Germanistik
+  place: Home office
+  area: daf
+  employer: Eckert
+  details:
+    salary: 42,00 € Pro Stunde
+    work:
+    - Homeoffice
+    hints:
+    - BAMF-Zulassung?
+    remote: true
+- title: Lehrkraft mit Schwerpunkt Deutsch/Mathematik/Englisch/DaF (Deutsch als Fremdsprache) & Alphabetisierung/Nebenfächer/WiB (m/w/d)
+  url: https://www.glassdoor.de/job-listing/lehrkraft-mit-schwerpunkt-deutsch-mathematik-englisch-daf-deutsch-als-fremdsprache-alphabetisierung-nebenfächer-wib-mwd-kbo-kliniken-des-bezirks-oberbayern-JV_IC2740825_KO0,119_KE120,155.htm?jl=1010346979357
+  source: Glassdoor, Germanistik
+  place: Haar
+  area: daf
+  employer: Kliniken des Bezirks Oberbayern
+  details:
+    languages:
+    - Englisch (erwähnt)
+    ad_language: de
+- title: Lektor mit Schwerpunkt Textentwicklung (m/w/d)
+  url: https://www.glassdoor.de/job-listing/lektor-mit-schwerpunkt-textentwicklung-mwd-litura-gmbh-JV_IC2622109_KO0,42_KE43,54.htm?jl=1010356868617
+  source: Glassdoor, Germanistik
+  place: Berlin
+  area: humanities
+  employer: LITURA Treuhand
+  details: {}
+- title: Sprachförderkraft (m/w/d) Deutsch (DaF/DaZ) im Kita-Bereich Köln Chorweiler
+  url: https://www.glassdoor.de/job-listing/sprachförderkraft-mwd-deutsch-daf-daz-im-kita-bereich-köln-chorweiler-eloquens-bgk-sprachschule-gmbh-JV_KO0,69_KE70,100.htm?jl=1010354747206
+  source: Glassdoor, Germanistik
+  place: Germany
+  area: daf
+  employer: Eloquens BGK Sprachschule GmbH
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    salary: 24,00 € Pro Stunde
+    evidence:
+      Hochschulabschluss: aF/DaZ) im Kita-Bereich Köln Chorweiler Ein abgeschlossenes Hochschulstudium im sprachbezogenen Bereich, zum Beispiel Deutsch als Fremd
+    hints:
+    - Linguistik genannt
+    hum_q: fits
+- title: Volontariat Herstellung Druck und digital, Verlag Frank & Timme, Berlin
+  url: https://www.glassdoor.de/job-listing/volontariat-herstellung-druck-und-digital-verlag-frank-timme-berlin-börsenverein-des-deutschen-buchhandels-JV_IC2622109_KO0,67_KE68,106.htm?jl=1010324958003
+  source: Glassdoor, Germanistik
+  place: Berlin
+  area: humanities
+  employer: Börsenverein des Deutschen Buchhandels
+  details:
+    languages:
+    - Englisch (erwähnt)
+    level: Praktikum/Studierende
+    work:
+    - Anstellung
+    hints:
+    - Einstieg möglich
+- title: Editor Web & Print (m/w/d)
+  url: https://www.glassdoor.de/job-listing/editor-web-print-mwd-documenta-und-museum-fridericianum-JV_IC2626047_KO0,20_KE21,55.htm?jl=1010333147052
+  source: Glassdoor, Lektorat
+  place: Kassel
+  area: humanities
+  employer: Documenta und Museum Fridericianum
+  details:
+    languages:
+    - Englisch (erwähnt)
+- title: Lektor (m/w/d) im Bereich Belletristik
+  url: https://www.glassdoor.de/job-listing/lektor-mwd-im-bereich-belletristik-ganske-verlagsgruppe-JV_IC2804376_KO0,34_KE35,55.htm?jl=1009634731916
+  source: Glassdoor, Lektorat
+  place: Hamburg
+  area: humanities
+  employer: Ganske Verlagsgruppe
+  details:
+    languages:
+    - Englisch (Pflicht)
+- title: Lektor:in (m/w/d) in Vollzeit, BeBra Verlag, Berlin
+  url: https://www.glassdoor.de/job-listing/lektor-in-mwd-in-vollzeit-bebra-verlag-berlin-börsenverein-des-deutschen-buchhandels-JV_IC2622109_KO0,45_KE46,84.htm?jl=1010354768825
+  source: Glassdoor, Lektorat
+  place: Berlin
+  area: humanities
+  employer: Börsenverein des Deutschen Buchhandels
+  details:
+    ad_language: de
+- title: Lektorat / Korrektorat Verlag Lektor in Vollzeit im Home-Office (all genders)
+  url: https://www.glassdoor.de/job-listing/lektorat-korrektorat-verlag-lektor-in-vollzeit-im-home-office-all-genders-brainbook-brain-media-gmbh-JV_IC2622109_KO0,73_KE74,100.htm?jl=1010325629459
+  source: Glassdoor, Lektorat
+  place: Berlin
+  area: humanities
+  employer: BrainBook (Brain Media GmbH)
+  details:
+    salary: 33.000 € - 35.000 €
+    work:
+    - Homeoffice
+    remote: true
+- title: Praktikum im Verlag – Lektorat Jan Thorbecke Verlag | Lebensart, Geschichte & Landeskunde
+  url: https://www.glassdoor.de/job-listing/praktikum-im-verlag-lektorat-jan-thorbecke-verlag-lebensart-geschichte-landeskunde-schwabenverlag-ag-JV_IC2687698_KO0,82_KE83,100.htm?jl=1010280216444
+  source: Glassdoor, Lektorat
+  place: Ostfildern
+  area: humanities
+  employer: Schwabenverlag AG
+  details:
+    level: Praktikum/Studierende
+    hum_q: general
+- title: Redakteur (m/w/d) für das Fach Biologie
+  url: https://www.glassdoor.de/job-listing/redakteur-mwd-für-das-fach-biologie-cc-buchner-verlag-gmbh-co-kg-JV_IC2747864_KO0,35_KE36,64.htm?jl=1010278688263
+  source: Glassdoor, Lektorat
+  place: Bamberg
+  area: humanities
+  employer: CC Buchner
+  details: {}
+- title: Redakteur*in für Musikpädagogik (m/w/d)
+  url: https://www.glassdoor.de/job-listing/redakteur-in-für-musikpädagogik-mwd-conbrio-verlagsgesellschaft-mbh-JV_IC2662127_KO0,35_KE36,67.htm?jl=1010357024119
+  source: Glassdoor, Lektorat
+  place: Handorf
+  area: humanities
+  employer: ConBrio Verlagsgesellschaft mbH
+  details: {}
+- title: Redakteur/in (m/w/d)
+  url: https://www.glassdoor.de/job-listing/redakteur-in-mwd-islamic-relief-JV_IC5023222_KO0,16_KE17,31.htm?jl=1010353707383
+  source: Glassdoor, Lektorat
+  place: Köln
+  area: humanities
+  employer: Islamic Relief
+  details:
+    languages:
+    - Englisch (erwähnt)
+- title: Redakteur/in für Lektorat, SEO-Texte und Social Media (m/w/d)
+  url: https://www.glassdoor.de/job-listing/redakteur-in-für-lektorat-seo-texte-und-social-media-mwd-sumax-JV_IC2694958_KO0,56_KE57,62.htm?jl=1010324562179
+  source: Glassdoor, Lektorat
+  place: Dortmund
+  area: humanities
+  employer: Sumax
+  details: {}
+- title: Volontariat (m/w/d) in den Programmbereichen Thienemann, Gabriel und Aladin
+  url: https://www.glassdoor.de/job-listing/volontariat-mwd-in-den-programmbereichen-thienemann-gabriel-und-aladin-thienemann-verlag-JV_IC2507190_KO0,70_KE71,88.htm?jl=1010324640648
+  source: Glassdoor, Lektorat
+  place: Stuttgart
+  area: humanities
+  employer: Thienemann Verlag
+  details:
+    languages:
+    - Englisch (erwähnt)
+    level: Praktikum/Studierende
+    hints:
+    - Einstieg möglich
+- title: Volontär*in Lektorat für den Bereich Bewusst leben (m/w/d)
+  url: https://www.glassdoor.de/job-listing/volontär-in-lektorat-für-den-bereich-bewusst-leben-mwd-verlagsgruppe-droemer-knaur-JV_IC4990924_KO0,54_KE55,82.htm?jl=1010333175670
+  source: Glassdoor, Lektorat
+  place: München
+  area: humanities
+  employer: Verlagsgruppe Droemer Knaur
+  details:
+    languages:
+    - Englisch (erwähnt)
+    salary: 2.500 €
+- title: Lehrer:in (DaF/DaZ) in Präsenz (30€/Stunde)
+  url: https://www.glassdoor.de/job-listing/lehrer-in-daf-daz-in-präsenz-30-stunde-speakeasy-münchen-gmbh-JV_IC2462939_KO0,38_KE39,61.htm?jl=1010301255565
+  source: Glassdoor, Linguistik
+  place: Bremen
+  area: daf
+  employer: Speakeasy München
+  details:
+    salary: 30,00 € Pro Stunde
+- title: Lehrkraft (m/w/d) für besondere Aufgaben für Deutsch als Fremd- und Zweitsprache
+  url: https://www.glassdoor.de/job-listing/lehrkraft-mwd-für-besondere-aufgaben-für-deutsch-als-fremd-und-zweitsprache-universität-bielefeld-JV_IC2817719_KO0,75_KE76,97.htm?jl=1010356651886
+  source: Glassdoor, Linguistik
+  place: Bielefeld
+  area: daf
+  employer: Universität Bielefeld
+  details:
+    requirements:
+    - Master/Staatsexamen
+    languages:
+    - Englisch (erwähnt)
+    - Arabisch (erwähnt)
+    level: Master
+    evidence:
+      Master/Staatsexamen: Abgeschlossenes wissenschaftliches Hochschulstudium (z. B. Master oder Diplom) im Bereich Deutsch als Fremd- und Zweitsprache
+      Hochschulabschluss: Fremd- und Zweitsprache Abgeschlossenes wissenschaftliches Hochschulstudium (z. B. Master oder Diplom) im Bereich Deutsch als Fremd- un
+    hints:
+    - Master/Promotion
+- title: Lehrkraft für Berufssprachkurse Pflege
+  url: https://www.glassdoor.de/job-listing/lehrkraft-für-berufssprachkurse-pflege-sprachportal-gmbh-JV_IC4991724_KO0,38_KE39,56.htm?jl=1009909185397
+  source: Glassdoor, Linguistik
+  place: Offenbach am Main
+  area: daf
+  employer: Sprachportal GmbH
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    salary: 3.600 €
+    evidence:
+      Hochschulabschluss: Lehrkraft für Berufssprachkurse Pflege Ein abgeschlossenes Hochschulstudium (z.B. DaF/DaZ, Germanistik, Linguistik, Pädagogik) oder ein
+    hints:
+    - Linguistik genannt
+    - BAMF-Zulassung?
+    hum_q: fits
+- title: Prozessmanager:in Lektorat (d/m/w) in 50%
+  url: https://www.glassdoor.de/job-listing/prozessmanager-in-lektorat-dmw-in-50-haufe-group-JV_IC2507190_KO0,36_KE37,48.htm?jl=1010241005553
+  source: Glassdoor, Linguistik
+  place: Stuttgart
+  area: humanities
+  employer: Haufe Group
+  details:
+    start: sofort
+- title: Studentische Hilfskraft (m/w/d) im Bereich Linguistik
+  url: https://www.glassdoor.de/job-listing/studentische-hilfskraft-mwd-im-bereich-linguistik-id-berlin-JV_IC2622109_KO0,49_KE50,59.htm?jl=1009943342858
+  source: Glassdoor, Linguistik
+  place: Berlin
+  area: linguistics
+  employer: ID Berlin
+  details:
+    languages:
+    - Englisch (erwähnt)
+    - Französisch (erwähnt)
+    level: Praktikum/Studierende
+    hints:
+    - Linguistik genannt
+    hum_q: fits
+- title: Wissenschaftliche Mitarbeit auf dem Gebiet Spracherwerb
+  url: https://www.glassdoor.de/job-listing/wissenschaftliche-mitarbeit-auf-dem-gebiet-spracherwerb-leibniz-university-hannover-JV_IC2651024_KO0,55_KE56,83.htm?jl=1010341591493
+  source: Glassdoor, Linguistik
+  place: Hannover
+  area: linguistics
+  employer: Leibniz University Hannover
+  details:
+    requirements:
+    - Master/Staatsexamen
+    languages:
+    - Englisch (Pflicht)
+    level: Master
+    evidence:
+      Master/Staatsexamen: st ein abgeschlossenes wissenschaftliches Hochschulstudium (Master, Magister, Staatsexamen oder vergleichbar) in Germanistik,
+      Hochschulabschluss: die Einstellung ist ein abgeschlossenes wissenschaftliches Hochschulstudium (Master, Magister, Staatsexamen oder vergleichbar) in Germa
+    hints:
+    - Master/Promotion
+    hum_q: fits
+- title: Wissenschaftliche/r Mitarbeiter/in (m/w/d) - Romanische Sprachwissenschaft / Linguistik
+  url: https://www.glassdoor.de/job-listing/wissenschaftliche-r-mitarbeiter-in-mwd-romanische-sprachwissenschaft-linguistik-universität-rostock-JV_IC2529165_KO0,79_KE80,99.htm?jl=1010354543239
+  source: Glassdoor, Linguistik
+  place: Rostock
+  area: linguistics
+  employer: Universität Rostock
+  details:
+    requirements:
+    - Master/Staatsexamen
+    languages:
+    - Französisch (erwähnt)
+    level: Master
+    evidence:
+      Master/Staatsexamen: uistik Abgeschlossenes wissenschaftliches Hochschulstudium (Staatsexamen, Diplom, Master oder vergleichbarer Abschluss) in Romanisti
+      Hochschulabschluss: issenschaft / Linguistik Abgeschlossenes wissenschaftliches Hochschulstudium (Staatsexamen, Diplom, Master oder vergleichbarer Abschluss
+    hints:
+    - Linguistik genannt
+    - Master/Promotion
+    hum_q: fits
+- title: Wissenschaftliche:r Mitarbeiter:in für Englische Sprachwissenschaft
+  url: https://www.glassdoor.de/job-listing/wissenschaftliche-r-mitarbeiter-in-für-englische-sprachwissenschaft-friedrich-schiller-universität-jena-JV_IC2514770_KO0,67_KE68,103.htm?jl=1010341161453
+  source: Glassdoor, Linguistik
+  place: Jena
+  area: linguistics
+  employer: Friedrich-Schiller-Universität Jena
+  details:
+    requirements:
+    - Hochschulabschluss
+    languages:
+    - Englisch (erwähnt)
+    level: Master
+    evidence:
+      Hochschulabschluss: he Sprachwissenschaft Sie verfügen über ein abgeschlossenes Hochschulstudium im Bereich Anglistik oder Sprachwissenschaft. Die Friedrich
+    hints:
+    - Linguistik genannt
+    hum_q: fits
+- title: Lehrkraft / Dozent (m/w/d) für Integrationssprachkurse (§15 IntV.)
+  url: https://www.glassdoor.de/job-listing/lehrkraft-dozent-mwd-für-integrationssprachkurse-15-intv-ps-praxis-und-seminare-gmbh-JV_IC2588600_KO0,56_KE57,84.htm?jl=1009746581552
+  source: Glassdoor, Sprachwissenschaft
+  place: Coburg
+  area: daf
+  employer: P&S praxis und seminare GmbH
+  details:
+    requirements:
+    - BAMF-Zulassung
+    evidence:
+      BAMF-Zulassung: Lehrkraft / Dozent (m/w/d) für Integrationssprachkurse (§15 IntV.) Lehrkraft / Dozent (m/w/d) für Integrationssprachkurse (§
+- title: Lehrkraft für Deutsch (m/w/d)
+  url: https://www.glassdoor.de/job-listing/lehrkraft-für-deutsch-mwd-academedia-JV_IC2712850_KO0,25_KE26,36.htm?jl=1010322110434
+  source: Glassdoor, Sprachwissenschaft
+  place: Potsdam
+  area: daf
+  employer: AcadeMedia PreSchools
+  details:
+    work:
+    - unbefristet
+    - Anstellung
+- title: Praktikum im Bereich DaF / DaZ / Germanistik / Geistes-/Sprachwissenschaften
+  url: https://www.glassdoor.de/job-listing/praktikum-im-bereich-daf-daz-germanistik-geistes-sprachwissenschaften-mitteldeutsches-institut-für-qualifikation-und-berufliche-rehabilitation-JV_IC2438182_KO0,69_KE70,142.htm?jl=1010205966283
+  source: Glassdoor, Sprachwissenschaft
+  place: Döbeln
+  area: daf
+  employer: Mitteldeutsches Institut für Qualifikation und berufliche Rehabilitation
+  details:
+    level: Praktikum/Studierende
+    hints:
+    - Linguistik genannt
+- title: Trainer:in Deutsch DAF / BAMF in Oranienburg (m/w/d)
+  url: https://www.glassdoor.de/job-listing/trainer-in-deutsch-daf-bamf-in-oranienburg-mwd-wbs-gruppe-JV_IC2703416_KO0,46_KE47,57.htm?jl=1009872848989
+  source: Glassdoor, Sprachwissenschaft
+  place: Oranienburg
+  area: daf
+  employer: WBS GRUPPE
+  details:
+    hints:
+    - BAMF-Zulassung?
+- title: Wissenschaftliche*r Mitarbeiter*in (m/w/d) - Französische und Italienische Sprachwissenschaft
+  url: https://www.glassdoor.de/job-listing/wissenschaftliche-r-mitarbeiter-in-mwd-französische-und-italienische-sprachwissenschaft-universität-mainz-JV_IC2721764_KO0,87_KE88,105.htm?jl=1010354833356
+  source: Glassdoor, Sprachwissenschaft
+  place: Mainz
+  area: linguistics
+  employer: Universität Mainz
+  details:
+    requirements:
+    - Master/Staatsexamen
+    languages:
+    - Englisch (erwähnt)
+    - Französisch (erwähnt)
+    - Italienisch (erwähnt)
+    level: Master
+    evidence:
+      Master/Staatsexamen: greich abgeschlossenes wissenschaftliches Hochschulstudium (Diplom, Magister, Master oder Lehramt) im Fach Romanistik mit eine
+      Hochschulabschluss: enschaft Ein erfolgreich abgeschlossenes wissenschaftliches Hochschulstudium (Diplom, Magister, Master oder Lehramt) im Fach Romanistik
+    hints:
+    - Linguistik genannt
+    - Master/Promotion
+    hum_q: fits
+- title: Wissenschaftliche/r Mitarbeiter/in (m/w/d) Anglistik, Forschungsschwerpunkt Englische Sprachwissenschaft und Geschichte der englischen Sprache
+  url: https://www.glassdoor.de/job-listing/wissenschaftliche-r-mitarbeiter-in-mwd-anglistik-forschungsschwerpunkt-englische-sprachwissenschaft-und-geschichte-der-englischen-sprache-justus-liebig-university-giessen-JV_IC2556401_KO0,137_KE138,170.htm?jl=1010341287719
+  source: Glassdoor, Sprachwissenschaft
+  place: Gießen
+  area: linguistics
+  employer: Justus Liebig University Giessen
+  details:
+    languages:
+    - Englisch (erwähnt)
+    level: Master
+    hints:
+    - Linguistik genannt
+    start: '2027-04-01'
+- title: Beauftragte/-r (m/w/d) für Sprachkurse und Prüfungen am Goethe-Institut Zypern
+  url: https://www.goethe.de/de/kar/ovr/jpd.cfm?job_id=12425
+  source: Goethe-Institut (Zentrale)
+  country: Zypern
+  place: Nikosia, Zypern
+  area: daf
+  employer: Goethe-Institut
+  date: Beginn 01.03.2027
+- title: Freiberufliche Lehrkräfte für Kinder-, Jugend- und Erwachsenenkurse
+  url: https://www.goethe.de/ins/ao/de/ueb/kar/frb.html
+  source: Goethe-Institut Angola
+  country: Angola
+  area: daf
+- title: Honorarlehrkraft
+  url: https://www.goethe.de/ins/au/de/ueb/kar/gtm.html
+  source: Goethe-Institut Australien
+  country: Australien
+  area: daf
+- title: Lehrkraft für Deutsch als Fremdsprache (Vollzeit)
+  url: https://www.goethe.de/ins/ba/de/ueb/aus/sa.html
+  source: Goethe-Institut Bosnien-Herzegowina
+  country: Bosnien-Herzegowina
+  area: daf
+- title: Honorarlehrkräfte
+  url: https://www.goethe.de/ins/bg/de/ueb/kar/hon.html
+  source: Goethe-Institut Bulgarien
+  country: Bulgarien
+  area: daf
+- title: 'Stellenausschreibung: Vertragslehrkraft für Sonderaufgaben am Goethe-Institut Chile'
+  url: https://www.goethe.de/ins/cl/de/ueb/kar/vlk.html
+  source: Goethe-Institut Chile
+  country: Chile
+  area: daf
+- title: Stellenausschreibung Lehrkraft für Deutsch als Fremdsprache Lyon (PDF, 175 KB)
+  url: https://www.goethe.de/resources/files/pdf361/de_stellenausschreibung-lehrkraft_2027.pdf
+  source: Goethe-Institut Frankreich
+  country: Frankreich
+  area: daf
+- title: Stellenausschreibung Lehrkraft für Deutsch als Fremdsprache Paris (PDF, 149 KB)
+  url: https://www.goethe.de/resources/files/pdf359/ausschreibung-lehrkraft_de_dez2026.pdf
+  source: Goethe-Institut Frankreich
+  country: Frankreich
+  area: daf
+- title: Anmeldung für Lehrkräfte
+  url: https://www.goethe.de/ins/gr/de/sta/ath/de/spr/prf/leh.html
+  source: Goethe-Institut Griechenland
+  country: Griechenland
+  place: Griechenland
+  area: daf
+- title: Grünes Diplom - Unterrichten am Goethe-Institut
+  url: https://www.goethe.de/ins/gb/de/ueb/kar.html#gr-nes-diplom-unterrichten-am-goethe-institut
+  source: Goethe-Institut Großbritannien
+  country: Großbritannien
+  place: Die
+  area: daf
+- title: Grünes Diplom - Unterrichten am Goethe-Institut
+  url: https://www.goethe.de/ins/gb/de/sta/lon/ueb/kar.html#gr-nes-diplom-unterrichten-am-goethe-institut
+  source: Goethe-Institut Großbritannien
+  country: Großbritannien
+  place: London
+  area: daf
+- title: DaF-Lehrer/ DaF-Lehrerin
+  url: https://www.goethe.de/ins/in/de/sta/kol/ueb/kar/dfl.html
+  source: Goethe-Institut Indien
+  country: Indien
+  place: Kolkata
+  area: daf
+- title: Vertragslehrkraft – Goethe-Institut Rom
+  url: https://www.goethe.de/ins/it/de/ueb/kar/lhk.html
+  source: Goethe-Institut Italien
+  country: Italien
+  place: Rom
+  area: daf
+- title: Ausbildung „Grünes Diplom“
+  url: https://www.goethe.de/ins/jo/de/ueb/kar/asw.html
+  source: Goethe-Institut Jordanien
+  country: Jordanien
+  area: daf
+- title: Freiberufliche Tätigkeit auf Honorarbasis
+  url: https://www.goethe.de/ins/jo/de/ueb/kar.html#freiberufliche-t-tigkeit-auf-honorarbasis
+  source: Goethe-Institut Jordanien
+  country: Jordanien
+  area: daf
+- title: Honorarlehrkräfte für Deutsch als Fremdsprache Prüfende/Bewertende
+  url: https://www.goethe.de/ins/jo/de/ueb/kar/rtw.html
+  source: Goethe-Institut Jordanien
+  country: Jordanien
+  area: daf
+- title: Deutschlehrkraft auf Honorarbasis (PDF, 163 KB)
+  url: https://www.goethe.de/resources/files/pdf347/stellenausschreibung-hlk-permanent_deutsch.pdf
+  source: Goethe-Institut Kasachstan
+  country: Kasachstan
+  area: daf
+- title: Dauerausschreibungen
+  url: https://www.goethe.de/ins/kr/de/uun/kar.html#dauerausschreibungen
+  source: Goethe-Institut Korea
+  country: Korea
+  area: daf
+- title: Teilzeit DaF-Lehrkraft
+  url: https://www.goethe.de/ins/kr/de/uun/kar/onfdau.html
+  source: Goethe-Institut Korea
+  country: Korea
+  area: daf
+- title: Honorarlehrkräfte (m/w/d) für Deutsch als Fremdsprache am Goethe-Institut Libanon
+  url: https://www.goethe.de/ins/lb/de/ueb/kar/cae.html
+  source: Goethe-Institut Libanon
+  country: Libanon
+  area: daf
+- title: HONORORAR LEHRKRÄFTE
+  url: https://www.goethe.de/resources/files/pdf359/gi_kl-hlk_v3333.pdf
+  source: Goethe-Institut Malaysia
+  country: Malaysia
+  area: daf
+- title: Honorarlehrkräfte für Sprachkurse (nach marokkanischem Arbeitsrecht)
+  url: https://www.goethe.de/ins/ma/de/ueb/kar/stl.html
+  source: Goethe-Institut Marokko
+  country: Marokko
+  area: daf
+- title: Lehrkraft für Deutsch als Fremdsprache am Goethe-Institut Namibia
+  url: https://www.goethe.de/resources/files/pdf328/stellenausschreibung-hlk-20242024.pdf
+  source: Goethe-Institut Namibia
+  country: Namibia
+  area: daf
+- title: Lehrkräfte in Teilzeit
+  url: https://www.goethe.de/ins/nz/de/ueb/kar/dle.html
+  source: Goethe-Institut Neuseeland
+  country: Neuseeland
+  area: daf
+- title: SCHULWÄRTS! - Schulpraktika für Lehramtsstudierende in den Niederlanden
+  url: https://www.goethe.de/de/spr/sbp/sch.html
+  source: Goethe-Institut Niederlande
+  country: Niederlande
+  area: daf
+- title: Mitarbeitende in Vollzeit Büro für Sprachkurse und Prüfungen
+  url: https://www.goethe.de/ins/sa/de/ueb/kar/rez.html
+  source: Goethe-Institut Saudi-Arabien
+  country: Saudi-Arabien
+  area: daf
+- title: Lehrkraft (teilzeit) für Deutsch als Fremdsprache und Prüfungen
+  url: https://www.goethe.de/ins/sg/de/ueb/kar/hlk.html
+  source: Goethe-Institut Singapur
+  country: Singapur
+  area: daf
+- title: Bewerbungsverfahren für Deutschlehrkräfte
+  url: https://www.goethe.de/ins/es/de/sta/bcn/ueb/kar.html#bewerbungsverfahren-f-r-deutschlehrkr-fte
+  source: Goethe-Institut Spanien
+  country: Spanien
+  place: Barcelona
+  area: daf
+- title: Beauftragte*r für Sprachkurse und Prüfungen
+  url: https://www.goethe.de/ins/za/de/ueb/kar/bsp.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  area: daf
+- title: Honorarlehrkräfte
+  url: https://www.goethe.de/ins/za/de/ueb/kar/kur.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  area: daf
+- title: Honorarlehrkraft (m/w/d)
+  url: https://www.goethe.de/ins/tw/de/ueb/kar/hon.html
+  source: Goethe-Institut Taipeh
+  country: Taipeh
+  area: daf
+- title: Honorarlehrkraft am Goethe-Institut Tansania (Ortskraft)
+  url: https://www.goethe.de/ins/ts/de/ueb/kar/hlk.html
+  source: Goethe-Institut Tansania
+  country: Tansania
+  area: daf
+- title: Aktuelle Stellenauschreibungen
+  url: https://www.goethe.de/ins/vn/de/sta/hcm/ueb/kar.html#aktuelle-stellenauschreibungen
+  source: Goethe-Institut Vietnam SR
+  country: Vietnam SR
+  place: Ho Chi Minh Stadt
+  area: daf
+- title: Ausschreibung für Internationale Daf-Lehrkräfte
+  url: https://www.goethe.de/ins/vn/de/sta/hcm/ueb/kar/hcm-daf-lehrkraefte.html
+  source: Goethe-Institut Vietnam SR
+  country: Vietnam SR
+  place: Ho Chi Minh Stadt
+  area: daf
+- title: Honorarlehrkräfte
+  url: https://www.goethe.de/ins/et/de/ueb/kar/hnl.html
+  source: Goethe-Institut Äthiopien
+  country: Äthiopien
+  area: daf
+- title: 'CAU Kiel: DaF-Lehrkräfte (m/w/d) zur Unterstützung unseres Teams von Lehrbeauftragten gesucht'
+  url: https://www.hueber.de/jobs/cau-kiel-daf-lehrkrafte-m-w-d-zur-unterstutzung-unseres-teams-von-lehrbeauftragten-gesucht-hszgctnu
+  source: Hueber-Jobbörse für Lehrende (DaF/DaZ)
+  place: Kiel
+  area: daf
+  employer: 'Beginn: variabel'
+  details:
+    requirements:
+    - Hochschulabschluss
+    - DaF/DaZ-Qualifikation
+    level: Bachelor
+    weekly_hours: 8.0
+    evidence:
+      Hochschulabschluss: ren Bewertung Voraussetzungen für eine Tätigkeit sind • Ein Hochschulabschluss (vorzugsweise Philologien bzw. Germanistik/DaF) oder DaF-Qu
+      DaF/DaZ-Qualifikation: chluss (vorzugsweise Philologien bzw. Germanistik/DaF) oder DaF-Qualifikationen/Erfahrungen im Unterricht Deutsch als Fremdsprache • Eine
+    hum_q: fits
+    ad_language: de
+- title: DAZ Lehrkraft für Azubikurs ab Januar gesucht (BAMF-Zulassung)
+  url: https://www.hueber.de/jobs/daz-lehrkraft-fur-azubikurs-ab-januar-gesucht-bamf-zulassung-scw5zuuo
+  source: Hueber-Jobbörse für Lehrende (DaF/DaZ)
+  area: daf
+  details:
+    requirements:
+    - BAMF-Zulassung
+    evidence:
+      BAMF-Zulassung: DAZ Lehrkraft für Azubikurs ab Januar gesucht (BAMF-Zulassung) « Zurück zur Übersicht Deutsch Online DAZ Lehrkraft für Az
+    hints:
+    - BAMF-Zulassung?
+    start: '2027-01-11'
+- title: Erfahrener DaF Lehrer für Online Unterricht, spezialisiert auf die Vorbereitung zur telc-Prüfung
+  url: https://www.hueber.de/jobs/erfahrener-daf-lehrer-fur-online-unterricht-spezialisiert-auf-die-vorbereitung-zur-telc-prufung-jazn9tcs
+  source: Hueber-Jobbörse für Lehrende (DaF/DaZ)
+  area: daf
+  employer: 'Beginn: Frühjahr 2026'
+  details:
+    requirements:
+    - BAMF-Zulassung
+    - Deutsch muttersprachlich/C2
+    languages:
+    - Englisch (Pflicht)
+    - Spanisch (Pflicht)
+    - Chinesisch (Pflicht)
+    evidence:
+      BAMF-Zulassung: t, spezialisiert auf die Vorbereitung zur telc-Prüfung, mit BAMF-Zulassung und TestDaF-Zusatzausbildung Erfahrener DaF-Lehrer, Niveau
+      Deutsch muttersprachlich/C2: au A1 bis C1, mehrsprachig (Chinesisch, Englisch, Spanisch, Muttersprache Deutsch) gibt Online-Unterricht an Einzelpersonen und Gruppen. Ich
+    hints:
+    - Prüfung
+    ad_language: de
+    remote: true
+- title: Freiberufliche Lehrkraft für ein DaF-Training in Berlin
+  url: https://www.hueber.de/jobs/freiberufliche-lehrkraft-fur-ein-daf-training-in-berlin-5xkjwnhd
+  source: Hueber-Jobbörse für Lehrende (DaF/DaZ)
+  area: daf
+  employer: 'Beginn: Januar 2027'
+  details:
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    start: '2027-01-01'
+    ad_language: de
+- title: Prüfungsadministration für telc- und/oder DTZ (m/w/d) auf Honorarbasis
+  url: https://www.hueber.de/jobs/prufungsadministration-fur-telc-und-oder-dtz-m-w-d-auf-honorarbasis-nvxn6suf
+  source: Hueber-Jobbörse für Lehrende (DaF/DaZ)
+  area: daf
+  employer: 'Beginn:'
+  details:
+    requirements:
+    - erste Erfahrung
+    salary: 35€ pro Unterrichtseinheit
+    deadline: '2026-12-31'
+    work:
+    - Anstellung
+    - Honorar
+    hints:
+    - Prüfung
+    - Honorar
+    ad_language: de
+- title: 2 wiss. Volontäre (w/ m/ d) für die KZ-Gedenkstätte Flossenbürg
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257345
+  source: KULTweet
+  place: Flossenbürg
+  area: humanities
+  employer: Stiftung Bayerische Gedenkstätten
+  date: Frist 17.01.2027
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - erste Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Master
+    salary: TV-L E13
+    deadline: '2027-01-17'
+    evidence:
+      Master/Staatsexamen: einer kultur- oder geisteswissenschaftlichen Fachrichtung (Master, Magister oder vergleichbar) Kenntnisse der NS-Geschichte,
+      Hochschulabschluss: etzung. Das brauchen wir von Ihnen einen wissenschaftlichen Hochschulabschluss in einer kultur- oder geisteswissenschaftlichen Fachrichtun
+    work:
+    - Homeoffice
+    - befristet
+    - Anstellung
+    - Zeitarbeit
+    hints:
+    - Master/Promotion
+    hum_q: general
+    start: '2027-05-01'
+    term_months: 24
+    ad_language: de
+- title: Akquise und künstlerisches Netzwerk (m/w/d) 80-100%
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257563
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Lautten Compagney GbR - Ensemble für Alte Musik
+  date: Frist 17.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    languages:
+    - Englisch (B2, von Vorteil)
+    level: Bachelor
+    deadline: '2027-01-17'
+    evidence:
+      Hochschulabschluss: itung von Engagements Das bringen Sie mit • abgeschlossenes Hochschulstudium, vorzugsweise Musikwissenschaft; willkommen sind ebenso Abs
+      Deutsch muttersprachlich/C2: auch außerhalb klassischer Bürozeiten erreichbar zu sein • Deutsch Muttersprache sowie sehr gute Englischkenntnisse (mindestens B2), weitere
+    work:
+    - Honorar
+    start: '2027-02-01'
+    ad_language: de
+- title: Assistenz (m/w/d) für den Bereich Marketing und Events in Vollzeit, 40h/ Woche, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257572
+  source: KULTweet
+  place: Hannover
+  area: marketing
+  employer: IdeenExpo GmbH
+  date: Frist 18.01.2027
+  details:
+    requirements:
+    - Führerschein
+    languages:
+    - Englisch (von Vorteil)
+    deadline: '2027-01-18'
+    weekly_hours: 40.0
+    evidence:
+      Führerschein: 'munikations- und Teamfähigkeit aus  Du verfügst über einen Führerschein der Klasse B Das bieten wir Dir:  Du kannst zusammen mit e'
+    work:
+    - befristet
+    start: sofort
+    term_end: '2028-12-31'
+    ad_language: de
+- title: Bildungsreferent*in für das Projekt mbt in Teilzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257574
+  source: KULTweet
+  place: Hamburg
+  area: humanities
+  employer: Arbeit und Leben Hamburg GmbH (gemeinnützige Gesellschaft)
+  date: Frist 24.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    salary: Entgeltgruppe 12
+    deadline: '2027-01-24'
+    evidence:
+      Hochschulabschluss: ist auszugehen. Bei Vorliegen eines abgeschlossenen (Fach-)Hochschulstudiums werden die Stellen nach dem Tarifvertrag der Arbeitsrechtl
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    start: '2027-04-01'
+    term_end: '2027-12-31'
+    ad_language: de
+- title: Bildungsreferent*in im Projekt empower in Teilzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257573
+  source: KULTweet
+  place: Hamburg
+  area: humanities
+  employer: Arbeit und Leben Hamburg GmbH (gemeinnützige Gesellschaft)
+  date: Frist 17.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    salary: Entgeltgruppe 12
+    deadline: '2027-01-17'
+    evidence:
+      Hochschulabschluss: t. Einstellungsvoraussetzung ist ein abgeschlossenes (Fach-)Hochschulstudium in der Sozialen Arbeit, Erziehungswissenschaft, Sozialwisse
+    work:
+    - befristet
+    - Anstellung
+    start: '2027-04-01'
+    term_end: '2027-12-31'
+    ad_language: de
+- title: Bildungsreferent*in mit 30h/ Woche (m/w/d), befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257602
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Kompetenzzentrum antisemitismuskritische Bildung und Forschung (KOAS)
+  date: Frist 03.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    deadline: '2027-01-03'
+    weekly_hours: 30.0
+    evidence:
+      Hochschulabschluss: 'rfassung von Fachbeiträgen Anforderungen:  Abgeschlossenes Hochschulstudium, vorzugsweise in Erziehungs-, Sozial-, oder Politikwissensc'
+    work:
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    start: '2027-03-01'
+    ad_language: de
+- title: Communications and Marketing Manager, full-time, 12-month contract
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257628
+  source: KULTweet
+  place: Berlin
+  area: marketing
+  employer: Tactical Tech Collective gGmbH
+  date: Frist 11.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - 5 Jahre Erfahrung
+    languages:
+    - Englisch (von Vorteil)
+    level: Bachelor
+    salary: 46,000€ - 50,000€
+    deadline: '2027-01-11'
+    evidence:
+      Hochschulabschluss: tnerships, and outreach. Your Profile Skills & Requirements Bachelor’s or Master’s degree in Communications, Marketing, Media, S
+    work:
+    - befristet
+    - Honorar
+    hints:
+    - Master/Promotion
+    start: sofort
+    term_months: 12
+    ad_language: en
+- title: Digitale Kommunikation und Content (m/w/d) mit 25h/ Woche, unbefristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257581
+  source: KULTweet
+  place: Baden-Baden
+  area: marketing
+  employer: Stadt Baden-Baden
+  date: Frist 31.12.2026
+  details:
+    salary: TVöD E9a
+    deadline: '2026-12-31'
+    weekly_hours: 25.0
+    work:
+    - Homeoffice
+    - unbefristet
+    - Anstellung
+    start: sofort
+    ad_language: de
+- title: Eventmanager*in (m/w/d) in der Öffentlichkeitsarbeit in Vollzeit, unbefristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257555
+  source: KULTweet
+  place: Berlin
+  area: marketing
+  employer: Bundestagsfraktion Bündnis 90/Die Grünen
+  date: Frist 10.01.2027
+  details:
+    deadline: '2027-01-10'
+    weekly_hours: 38.5
+    work:
+    - Homeoffice
+    - unbefristet
+    - Anstellung
+    start: sofort
+    ad_language: de
+- title: Forschungsassistent*in (m/ w/ d/ k.A.) in Vollzeit, unbefristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257625
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Deutsches Zentrum für Altersfragen (DZA)
+  date: Frist 04.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - mehrjährige Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Bachelor
+    salary: TVöD E9b
+    deadline: '2027-01-04'
+    evidence:
+      Hochschulabschluss: 'ne Büro- und Sekretariatsarbeiten Ihr Profil: • Erfolgreich abgeschlossenes Studium (Bachelor oder gleichwertig) im Bereich Sozial- und Geistes'
+    work:
+    - Gleitzeit
+    - unbefristet
+    - Anstellung
+    hints:
+    - Erfahrung verlangt
+    hum_q: general
+    start: sofort
+    ad_language: de
+- title: Innenstadtmanagement (w/ m/ d) mit Schwerpunkt Marketing und Öffentlichkeitsarbeit mit 29,25h/ Woche, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256828
+  source: KULTweet
+  place: Flensburg
+  area: marketing
+  employer: Stadt Flensburg
+  date: Frist 03.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    languages:
+    - Dänisch (von Vorteil)
+    level: Bachelor
+    salary: TVöD E11
+    deadline: '2027-01-03'
+    weekly_hours: 29.25
+    evidence:
+      Hochschulabschluss: 'ragung von Drittmitteln Ihr Profil: abgeschlossenes (Fach-) Hochschulstudium, vorzugsweise in den Fachrichtungen Wirtschaftswissenschaft'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    start: sofort
+    term_end: '2030-12-31'
+    ad_language: de
+- title: Koordinator Kulturelle Bildung und Soziokultur (m/w/d) in Vollzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257531
+  source: KULTweet
+  place: Halle (Saale)
+  area: humanities
+  employer: Stadt Halle (Saale)
+  date: Frist 05.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Führerschein
+    - mehrjährige Erfahrung
+    level: Bachelor
+    salary: TVöD E11
+    deadline: '2027-01-05'
+    evidence:
+      Hochschulabschluss: 'Erforderlich sind: ein abgeschlossenes Fachhochschul- oder Hochschulstudium auf mindestens Bachelorniveau in einer geisteswissenschaftl'
+      Führerschein: ln sowie im Zuwendungsrecht Kenntnisse im Projektmanagement Führerschein der Klasse B strukturiertes konzeptionelles Arbeiten Wir bi
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    hum_q: general
+    start: sofort
+    ad_language: de
+- title: Kursleiter*in (m/w/d) „Sprachkurs – Deutsch für Migrant*innen und Geflüchtete“ Sprachkurs Deutsch im JUZ, 2Tage/ Woche, Honorar
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257586
+  source: KULTweet
+  place: Mannheim
+  area: daf
+  employer: Förderverein für ein Jugendzentrum in Selbstverwaltung Mannheim e.V.
+  date: Frist 17.01.2027
+  details:
+    salary: 20 Euro / Stunde
+    deadline: '2027-01-17'
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    start: '2027-02-01'
+    ad_language: de
+- title: Landesbeauftragte für die Freiwilligen- und Begegnungsarbeit in Frankreich und dem Vereinigten Königreich (w/ m/ *) in Vollzeit, befristet Berlin oder Paris, Frankreich
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256867
+  source: KULTweet
+  place: Berlin oder Paris, Frankreich
+  area: education
+  employer: Aktion Sühnezeichen Friedensdienste e.V.
+  details:
+    work:
+    - befristet
+    ad_language: de
+- title: Lehrkraft für besondere Aufgaben, Deutsch als Fremdsprache (m/w/d) in Teilzeit, unbefristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256757
+  source: KULTweet
+  place: Zwickau
+  area: daf
+  employer: Westsächsische Hochschule Zwickau
+  date: Frist 03.01.2027
+  details:
+    salary: TV-L E11
+    deadline: '2027-01-03'
+    work:
+    - unbefristet
+    - Anstellung
+    start: sofort
+    ad_language: de
+- title: Lektor*in
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257609
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Verlag Klaus Wagenbach GmbH
+  details:
+    languages:
+    - Englisch (Pflicht)
+    - Spanisch (erwähnt)
+    - Italienisch (erwähnt)
+    ad_language: de
+- title: Marketingmanager*in (m/w/d), Teilzeit
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=255900
+  source: KULTweet
+  place: München
+  area: marketing
+  employer: oekom verlag GmbH
+  details:
+    requirements:
+    - mehrjährige Erfahrung
+    weekly_hours: 25.0
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - unbefristet
+    - befristet
+    hints:
+    - Erfahrung verlangt
+    start: sofort
+    ad_language: de
+- title: Minijob - Social Media für den Kreisverband
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257643
+  source: KULTweet
+  place: Rosenheim
+  area: marketing
+  employer: Bündnis 90/DIE GRÜNEN Rosenheim
+  date: Frist 24.01.2027
+  details:
+    salary: 16,23€
+    deadline: '2027-01-24'
+    ad_language: de
+- title: Mitarbeiter*in für Öffentlichkeitsarbeit, Presse und Social Media (w/ d/ m) in Teilzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257571
+  source: KULTweet
+  place: Berlin
+  area: marketing
+  employer: Evelyn Schötz (MdB), Fraktion Die Linke.
+  date: Frist 15.01.2027
+  details:
+    deadline: '2027-01-15'
+    weekly_hours: 20.0
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    start: '2027-02-01'
+    ad_language: de
+- title: PR Manager*in (m/w/d) mit Schwerpunkt Kinder- und Jugendbuch in Vollzeit
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257121
+  source: KULTweet
+  place: München
+  area: humanities
+  employer: Dorling Kindersley Verlag GmbH
+  details:
+    requirements:
+    - Hochschulabschluss
+    - mehrjährige Erfahrung
+    languages:
+    - Englisch (erwähnt)
+    - Französisch (erwähnt)
+    - Spanisch (erwähnt)
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: 'sammen. Qualifikationen Das bringst du mit: Ein erfolgreich abgeschlossenes Studium, idealerweise im Bereich Medien-, Kommunikations- oder Lite'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    ad_language: de
+- title: Projektleiter:*n (m/w/d) „Mobile Stadtteilarbeit“ mit 30h/ Woche, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257620
+  source: KULTweet
+  place: Berlin
+  area: geo_migration
+  employer: Interkulturanstalten Westend e.V.
+  date: Frist 10.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - 5 Jahre Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Bachelor
+    deadline: '2027-01-10'
+    weekly_hours: 30.0
+    evidence:
+      Hochschulabschluss: 'innerhalb der Ulme35 Dein Profil: • Du verfügst über einen Hochschulabschluss in Sozialer Arbeit, Sozialpädagogik, Stadtplanung/Stadtentw'
+    work:
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    start: sofort
+    term_end: '2027-12-31'
+    ad_language: de
+- title: Redakteur*in für Musikpädagogik, Vollzeit, unbefristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=255002
+  source: KULTweet
+  place: Handorf (bei Hamburg)
+  area: humanities
+  employer: Lugert Verlag GmbH & Co. KG
+  details:
+    work:
+    - unbefristet
+    start: sofort
+    ad_language: de
+- title: Referent*in für die Geschäftsstelle, Kultur, Kommunikation und Netzwerkkoordination (m/w/d) in Vollzeit, unbefristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257545
+  source: KULTweet
+  place: Rendsburg
+  area: marketing
+  employer: Landeskulturverband Schleswig-Holstein e.V.
+  date: Frist 15.01.2027
+  details:
+    deadline: '2027-01-15'
+    work:
+    - unbefristet
+- title: Referent*in mit dem Schwerpunkt Fördererbeziehungen, Eventmanagement und Kommunikation
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257596
+  source: KULTweet
+  place: Paderborn
+  area: marketing
+  employer: Stiftung Studienfonds OWL
+  date: Frist 31.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    languages:
+    - Englisch (Pflicht)
+    level: Bachelor
+    salary: TV-L E12
+    deadline: '2027-01-31'
+    evidence:
+      Hochschulabschluss: g. Anforderungsprofil Sie verfügen über ein abgeschlossenes Hochschulstudium. Sie bringen Berufserfahrung im Veranstaltungsmanagement mi
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - Anstellung
+    start: '2027-05-01'
+    ad_language: de
+- title: Referent/ in für Kommunikation und Veranstaltungsprogramm (m/w/d) in Vollzeit
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256662
+  source: KULTweet
+  place: Arnsberg-Herdringen
+  area: marketing
+  employer: Kulturstiftung Fürstenberg-Herdringen
+  date: Frist 31.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - mehrjährige Erfahrung
+    level: Bachelor
+    deadline: '2027-01-31'
+    evidence:
+      Hochschulabschluss: rstiftung Fürstenberg-Herdringen Seite 2 von 2 Ihr Profil • Abgeschlossenes Studium oder vergleichbare Qualifikation, etwa in Kommunikation, Ku
+    ad_language: de
+- title: Social Media Manager (m/w/d) in Teilzeit/ Vollzeit (75% bis 100%), befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257639
+  source: KULTweet
+  place: Berlin
+  area: marketing
+  employer: Leibniz-Gemeinschaft
+  date: Frist 21.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    languages:
+    - Englisch (Pflicht)
+    level: Bachelor
+    salary: TVöD E11
+    deadline: '2027-01-21'
+    evidence:
+      Hochschulabschluss: 'ie Ihre Stärken ein: ein abgeschlossenes wissenschaftliches Hochschulstudium bevorzugt im Bereich Journalismus, Medien-/ Kommunikationsw'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    hints:
+    - Einstieg möglich
+    start: sofort
+    ad_language: de
+- title: 'Stelle Digitale Öffentlichkeitsarbeit: Denkmal-Vermittlung mit 40%, befristet'
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257446
+  source: KULTweet
+  place: München
+  area: marketing
+  employer: Bayerischer Landesverein für Heimatpflege e.V.
+  date: Frist 17.01.2027
+  details:
+    salary: TVöD E11
+    deadline: '2027-01-17'
+    work:
+    - befristet
+    - Anstellung
+    hints:
+    - Einstieg möglich
+- title: Studentische Mitarbeiter*in (m/ w/ div) im Bereich Kommunikation mit 12-15h/ Woche
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257553
+  source: KULTweet
+  place: Berlin
+  area: marketing
+  employer: Anne Frank Zentrum e.V.
+  date: Frist 10.01.2027
+  details:
+    requirements:
+    - erste Erfahrung
+    level: Praktikum/Studierende
+    salary: TV-L E6
+    deadline: '2027-01-10'
+    weekly_hours: 15.0
+    work:
+    - befristet
+    - Anstellung
+    start: sofort
+    term_end: '2027-08-31'
+    ad_language: de
+- title: Studiengangskoordinator:in / künstlerische:n Mitarbeiter:in (m/w/d) in Teilzeit (50%) für den Masterstudiengang Kulturjournalismus
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257621
+  source: KULTweet
+  place: München
+  area: humanities
+  employer: Bayerische Theaterakademie August Everding
+  date: Frist 17.01.2027
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Unterrichtserfahrung
+    level: Master
+    deadline: '2027-01-17'
+    evidence:
+      Master/Staatsexamen: Profil Abgeschlossenes wissenschaftliches Hochschulstudium (Master, Magister, Diplom (Univ.) oder gleichwertig) in Journalismu
+      Hochschulabschluss: eater München Ihr Profil Abgeschlossenes wissenschaftliches Hochschulstudium (Master, Magister, Diplom (Univ.) oder gleichwertig) in Jou
+    hints:
+    - Master/Promotion
+    ad_language: de
+- title: Teamer*innen im Bereich politische Bildung für Workshops an Berliner Schulen auf Honorarbasis
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257644
+  source: KULTweet
+  place: Berlin
+  area: education
+  employer: Ufuq e. V.
+  date: Frist 24.01.2027
+  details:
+    deadline: '2027-01-24'
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    ad_language: de
+- title: Vermittler:in (m/w/d) "Deutsche Sprache und Kultur"
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=255973
+  source: KULTweet
+  place: remote
+  area: daf
+  employer: Lalia-Berlin GbR
+  date: Frist 31.12.2026
+  details:
+    requirements:
+    - DaF/DaZ-Qualifikation
+    deadline: '2026-12-31'
+    evidence:
+      DaF/DaZ-Qualifikation: nikator:innen - haben ein abgeschlossenes Germanistik- oder DaF-Studium oder gleichwertige Qualifikation sowie eine Verankerung in
+    work:
+    - Homeoffice
+    - Honorar
+    hum_q: fits
+    ad_language: de
+    remote: true
+- title: Verstärkung in den Bereichen Programmgestaltung, Kommunikation mit Autor*innen, Lektorat, Social Media sowie Presse- und Öffentlichkeitsarbeit mit etwa 20h/ Woche
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256589
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Bertz + Fischer Verlag GbR
+  details:
+    languages:
+    - Englisch (Pflicht)
+    weekly_hours: 20.0
+    work:
+    - Homeoffice
+    - Honorar
+    hum_q: general
+    ad_language: de
+- title: wiss. Mitarbeit (w/ m/ d) Demokratiebildung in der beruflichen Bildung und Arbeitswelt, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257614
+  source: KULTweet
+  place: Berlin
+  area: education
+  employer: Minor - Projektkontor für Bildung und Forschung gGmbH
+  date: Frist 06.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - mehrjährige Erfahrung
+    level: Bachelor
+    salary: TVöD E12
+    deadline: '2027-01-06'
+    weekly_hours: 32.0
+    evidence:
+      Hochschulabschluss: taufgaben Monitoring und Berichte zum Projekt Anforderungen Hochschulabschluss in einschlägigen Fachgebieten Fundierte und mehrjährige Erf
+    work:
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    hints:
+    - Erfahrung verlangt
+    start: '2027-01-18'
+    term_end: '2027-12-31'
+    ad_language: de
+- title: wiss. Volontariat (m/w/d) im Bereich Bildung und Vermittlung
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257342
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Stiftung Gedenkstätte Berlin-Hohenschönhausen
+  date: Frist 29.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - erste Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Praktikum/Studierende
+    salary: TV-L E13
+    deadline: '2027-01-29'
+    evidence:
+      Hochschulabschluss: 'beit in der Pädagogischen Arbeitsstelle Wir erwarten: - ein abgeschlossenes Studium der Geschichts- oder Politikwissenschaft, Museologie oder e'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - Anstellung
+    - Honorar
+    hints:
+    - Einstieg möglich
+    start: '2027-04-01'
+    ad_language: de
+- title: wiss. Volontariat Direktion (m/w/d)
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257344
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Stiftung Gedenkstätte Berlin-Hohenschönhausen
+  date: Frist 15.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - erste Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Praktikum/Studierende
+    salary: TV-L E13
+    deadline: '2027-01-15'
+    evidence:
+      Hochschulabschluss: 'Kommunikation Wir erwarten: Ein erfolgreich abgeschlossenes Hochschulstudium der Geschichts-, Politik- oder Kulturwissenschaften, des Mu'
+    work:
+    - Homeoffice
+    - Anstellung
+    hints:
+    - Einstieg möglich
+    start: '2027-03-01'
+    ad_language: de
+- title: wiss. Volontariat in der Stabsstelle Kommunikation und Öffentlichkeitsarbeit
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257343
+  source: KULTweet
+  place: Berlin
+  area: humanities
+  employer: Stiftung Gedenkstätte Berlin-Hohenschönhausen
+  date: Frist 08.01.2027
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - erste Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Praktikum/Studierende
+    salary: TV-L E13
+    deadline: '2027-01-08'
+    evidence:
+      Master/Staatsexamen: 'sletter Wir erwarten: Ein abgeschlossenes Hochschulstudium (Master oder Magister) der Fachrichtungen Geschichte, Politik-, Kul'
+      Hochschulabschluss: 'euung interner Newsletter Wir erwarten: Ein abgeschlossenes Hochschulstudium (Master oder Magister) der Fachrichtungen Geschichte, Polit'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    hints:
+    - Einstieg möglich
+    - Master/Promotion
+    start: '2027-03-15'
+    term_months: 24
+    ad_language: de
+- title: Kollegen*in als festangestellte Vertragslehrkraft mit Sonderaufgaben
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257626
+  source: KULTweet
+  country: Chile
+  place: Santiago, Chile
+  area: daf
+  employer: Goethe-Institut Chile
+  date: Frist 20.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Grünes Diplom
+    - Arbeitserlaubnis nötig
+    - Deutsch muttersprachlich/C2
+    - mehrjährige Erfahrung
+    level: Bachelor
+    deadline: '2027-01-20'
+    evidence:
+      Hochschulabschluss: und Prüfungsverfahren Das zeichnet Sie aus Abgeschlossenes Hochschulstudium, möglichst Deutsch als Fremdsprache Grünes Diplom oder verg
+      Grünes Diplom: ssenes Hochschulstudium, möglichst Deutsch als Fremdsprache Grünes Diplom oder vergleichbare Qualifikation Umfangreiche Unterrichtser
+      Arbeitserlaubnis nötig: nternen Vergütungsschema. Eine chilenische Aufenthalts- und Arbeitserlaubnis ist erforderlich. Das Goethe-Institut steht für die Vielfal
+      Deutsch muttersprachlich/C2: egleitlehrer*in (Deutsch lehren lernen) Sehr gute möglichst muttersprachliche Deutschkenntnisse (auf dem Niveau C1/C2) Hohe Organisationsfähigkei
+    work:
+    - Anstellung
+    hints:
+    - Ausland
+    - Working Holiday möglich
+    hum_q: fits
+    start: '2027-03-01'
+    ad_language: de
+- title: Koordinator*in Programmplanung und Veranstaltungsmanagement (m/w/d) in Voll-/ Teilzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257612
+  source: KULTweet
+  country: Deutschland
+  place: Berlin
+  area: humanities
+  employer: Stiftung Zentral- und Landesbibliothek Berlin (ZLB)
+  date: Frist 08.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - mehrjährige Erfahrung
+    level: Bachelor
+    salary: TV-L E11
+    deadline: '2027-01-08'
+    evidence:
+      Hochschulabschluss: Programmarbeit. Profil Du verfügst über ein abgeschlossenes Hochschulstudium (Bachelor oder FH-Diplom) im Bereich Kulturmanagement, Kult
+    work:
+    - befristet
+    - Anstellung
+    hints:
+    - Erfahrung verlangt
+    term_end: '2028-12-31'
+    ad_language: de
+- title: Lektor*in Kinderbuch (w/ m/ d)
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257337
+  source: KULTweet
+  country: Deutschland
+  place: München
+  area: humanities
+  employer: Edel Verlagsgruppe GmbH
+  details:
+    requirements:
+    - mehrjährige Erfahrung
+    languages:
+    - Englisch (erwähnt)
+    deadline: '2027-01-08'
+    work:
+    - Gleitzeit
+    hints:
+    - Erfahrung verlangt
+    hum_q: general
+    start: '2027-04-01'
+    ad_language: de
+- title: Volontariat Literatur zur Vorbereitung auf das Berufsbild Lektor:in (m/w/d) in Vollzeit
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256895
+  source: KULTweet
+  country: Deutschland
+  place: München
+  area: humanities
+  employer: Verlag C.H.Beck GmbH & Co. KG
+  details:
+    level: Praktikum/Studierende
+    deadline: '2028-12-02'
+    weekly_hours: 37.5
+    work:
+    - Homeoffice
+    - Gleitzeit
+    hints:
+    - Einstieg möglich
+    hum_q: general
+    ad_language: de
+- title: Kulturmanager:in (m/w/d) für das Demokratische Forum der Deutschen in Vollzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256925
+  source: KULTweet
+  country: Rumänien
+  place: Kronstadt/ Brașov, Rumänien
+  area: humanities
+  employer: ifa - Institut für Auslandsbeziehungen
+  date: Frist 10.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    languages:
+    - Rumänisch (von Vorteil)
+    level: Bachelor
+    deadline: '2027-01-10'
+    evidence:
+      Hochschulabschluss: te nachhaltig zu stärken Was Sie mitbringen Abgeschlossenes Bachelorstudium (z.B. Kultur-, Sprach-, Geistes- oder Sozialwissensc
+      Deutsch muttersprachlich/C2: a-Bereich Interesse an der deutschen Minderheit in Rumänien Deutschkenntnisse auf muttersprachlichem Niveau Rumänische Sprachkenntnisse erwünscht Ein hohes Maß
+    work:
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    hints:
+    - Ausland
+    hum_q: general
+    start: sofort
+    term_end: '2028-08-31'
+    ad_language: de
+    remote: true
+- title: Kulturmanager:in (m/w/d) für den Kulturverband Sathmarense in Vollzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=256926
+  source: KULTweet
+  country: Rumänien
+  place: Satu Mare/ Sathmar, Rumänien
+  area: humanities
+  employer: ifa - Institut für Auslandsbeziehungen
+  date: Frist 10.01.2027
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    languages:
+    - Rumänisch (von Vorteil)
+    level: Bachelor
+    deadline: '2027-01-10'
+    evidence:
+      Hochschulabschluss: und kulturelle Identität Was Sie mitbringen Abgeschlossenes Bachelorstudium (z.B. Kultur-, Sprach-, Geistes- oder Sozialwissensc
+      Deutsch muttersprachlich/C2: a-Bereich Interesse an der deutschen Minderheit in Rumänien Deutschkenntnisse auf muttersprachlichem Niveau Rumänische Sprachkenntnisse erwünscht Ein hohes Maß
+    work:
+    - Gleitzeit
+    - befristet
+    - Anstellung
+    hints:
+    - Ausland
+    hum_q: general
+    start: sofort
+    term_end: '2028-08-31'
+    ad_language: de
+    remote: true
+- title: Beauftragte/ -r (m/w/d) für Sprachkurse u. Prüfungen in Vollzeit, befristet
+  url: https://www.kultweet.de/stelle-oeffnen.php?anzeige=257177
+  source: KULTweet
+  country: Zypern
+  place: Nikosia, Zypern
+  area: daf
+  employer: Goethe-Institut Zypern
+  date: Frist 10.01.2027
+- title: Projektmanager (m/w/d) Fremdsprachen Lehrwerke
+  url: https://recruitingapp-5212.de.umantis.com/Vacancies/406/Description/1
+  source: Klett Sprachen (Stuttgart), Stellen
+  area: editorial
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    languages:
+    - Französisch (C1, erwähnt)
+    level: Bachelor
+    salary: 61.000,- Euro
+    evidence:
+      Hochschulabschluss: 'Portfolios Das solltest du mitbringen: Du verfügst über ein abgeschlossenes Studium im Bereich Linguistik/Sprachwissenschaft oder einer verglei'
+      Deutsch muttersprachlich/C2: st hochwertige Produkte für über 25 Sprachen, darunter auch Deutsch als Muttersprache, Zweitsprache und Fremdsprache. Neben Lehrwerken bieten wir
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - befristet
+    hum_q: fits
+    start: '2027-02-01'
+    term_months: 24
+    ad_language: de
+- title: Deutsch-Kursleitung (m/w/d) in Eschwege 4U
+  url: https://www.getbaito.com/de/job/deutsch4u-kursleitung-mwd-in-eschwege-johanniter-unfall-hilfe-ev_1
+  source: baito, Deutsch als Fremdsprache
+  area: daf
+  details:
+    salary: AVR E5
+    weekly_hours: 39.0
+    work:
+    - befristet
+    ad_language: de
+- title: Lehrkraft für Deutschkurse (m/w/d) in Hatzfeld (Eder)
+  url: https://www.getbaito.com/de/job/lehrkraft-fuer-deutschkurse-mwd-in-hatzfeld-eder-johanniter-unfall-hilfe-ev_1
+  source: baito, Deutsch als Fremdsprache
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - DaF/DaZ-Qualifikation
+    - BAMF-Zulassung
+    level: Bachelor
+    salary: AVR E8
+    weekly_hours: 39.0
+    evidence:
+      Hochschulabschluss: twortliche Arbeitsweise und Organisationstalent erfolgreich abgeschlossenes Studium in „Deutsch als Fremdsprache“, „Deutsch als Zweitsprache“ (
+      DaF/DaZ-Qualifikation: ehalt 47.937 bis 55.506 EUR/Jahr Anforderungen Erforderlich Studium DaF/DaZ BAMF Zertifikat Matchscore berechnen Matchscore Berechn
+      BAMF-Zulassung: in „Deutsch als Fremdsprache“, „Deutsch als Zweitsprache“ (§ 15 Abs. 1 IntV) oder gleichwertige Qualifikationen Zertifikat vom Bundesam
+    work:
+    - befristet
+    hum_q: fits
+    ad_language: de
+- title: Akademische:r Rat:rätin für Deutsch als Fremdsprache
+  url: https://www.getbaito.com/de/job/akademische-raetin-akademischer-rat-wmd-universitaetsbibliothek-der-universitaet-heidelberg
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Heidelberg
+  area: daf
+  employer: Universitätsbibliothek der Universität Heidelberg
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Deutsch muttersprachlich/C2
+    - mehrjährige Erfahrung
+    languages:
+    - Arabisch (von Vorteil)
+    level: Master
+    salary: Besoldung A13
+    deadline: '2026-12-31'
+    evidence:
+      Master/Staatsexamen: greich abgeschlossenes wissenschaftliches Hochschulstudium (Master oder vergleichbarer Abschluss) im Fach Deutsch als Fremd- u
+      Hochschulabschluss: m Niveau Ein erfolgreich abgeschlossenes wissenschaftliches Hochschulstudium (Master oder vergleichbarer Abschluss) im Fach Deutsch als
+      Deutsch muttersprachlich/C2: 'aktisierung von DaF-/DaZ-Unterrichtsmaterialien Ihr Profil: Deutschkenntnisse auf muttersprachlichem Niveau Ein erfolgreich abgeschlossenes wissenschaftliches H'
+    start: '2027-03-01'
+    ad_language: de
+- title: Deutschlehrkraft für Integrationskurse
+  url: https://www.getbaito.com/de/job/deutschlehrkraft-mwd-fuer-integrationskurse-auf-honorarbasis-gaw-institut-fuer-berufliche-bildung
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Erlangen
+  area: daf
+  employer: GAW Institut fuer berufliche Bildung
+  details:
+    requirements:
+    - Unterrichtserfahrung
+    weekly_hours: 15.0
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    - BAMF-Zulassung?
+    ad_language: de
+- title: Honorarkraft für Deutsch als Zweitsprache im Projekt Deutschsommer
+  url: https://www.getbaito.com/de/job/honorarkraft-mwd-fuer-den-unterricht-deutsch-als-zweitsprache-bildungspartner-main-kinzig
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Schlüchtern
+  area: daf
+  employer: Bildungspartner Main-Kinzig
+  details:
+    requirements:
+    - Unterrichtserfahrung
+    salary: 3.000 Euro
+    deadline: '2027-01-20'
+    work:
+    - befristet
+    - Honorar
+    hints:
+    - Honorar
+    ad_language: de
+- title: Lehrbeauftragte:r für Deutsch als Fremdsprache
+  url: https://www.getbaito.com/de/job/lehrbeauftragter-fuer-deutsch-als-fremdsprache-katholische-universitaet-eichstaett-ingolstadt
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Ingolstadt
+  area: daf
+  employer: Katholische Universität Eichstätt-Ingolstadt
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Unterrichtserfahrung
+    level: Bachelor
+    salary: € 38,00
+    deadline: '2027-01-20'
+    evidence:
+      Hochschulabschluss: kulturell zusammengesetzt. Anforderungsprofil Sie haben ein abgeschlossenes Studium (mind. BA-Abschluss) im Bereich Deutsch als Fremd-/Zweitspr
+    work:
+    - Honorar
+    hum_q: fits
+    ad_language: de
+- title: Lehrkraft für Deutsch als Fremdsprache
+  url: https://www.getbaito.com/de/job/lehrkraft-fuer-besondere-aufgaben-deutsch-als-fremdsprache-mwd-kenn-nr-sz-1b-westsaechsische-hochschule-zwickau-dezernat-personalangeleg
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Zwickau
+  area: daf
+  employer: Westsächsische Hochschule Zwickau Dezernat Personalangeleg.
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Unterrichtserfahrung
+    languages:
+    - Englisch (C1, erwähnt)
+    level: Master
+    salary: TV-L E11
+    deadline: '2027-01-03'
+    weekly_hours: 20.0
+    evidence:
+      Master/Staatsexamen: er ein abgeschlossenes wissenschaftliches Hochschulstudium (Diplom univ. bzw. M. A.) in Deutsch als Fremdsprache oder Germanis
+      Hochschulabschluss: 'n: Sie verfügen über ein abgeschlossenes wissenschaftliches Hochschulstudium (Diplom univ. bzw. M. A.) in Deutsch als Fremdsprache oder'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - unbefristet
+    - befristet
+    - Anstellung
+    hum_q: fits
+    start: sofort
+    ad_language: de
+- title: Lehrkraft für Deutsch als Fremdsprache im Beruf
+  url: https://www.getbaito.com/de/job/lehrkraft-dozent-mwd-fuer-deutsch-als-fremdsprache-erfurt-sbh-nordost-gmbh
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Erfurt
+  area: daf
+  employer: SBH Nordost GmbH
+  details:
+    requirements:
+    - Hochschulabschluss
+    - 1 Jahr Erfahrung
+    level: Bachelor
+    weekly_hours: 25.0
+    evidence:
+      Hochschulabschluss: der Netzwerkarbeit Ihr Profil Einen passenden Berufs- oder Studienabschluss Pädagogische Eignung, nachgewiesen über die Meisterprüfung,
+    work:
+    - Anstellung
+    start: '2027-01-11'
+    ad_language: de
+- title: Lehrkraft für Deutsch als Fremdsprache und Französisch
+  url: https://www.getbaito.com/de/job/lehrkraft-fuer-besondere-aufgaben-deutsch-als-fremdsprache-und-franzoesisch-mwd-hochschule-fuer-technik-und-wirtschaft-des-saarlandes
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Saarbrücken
+  area: daf
+  employer: Hochschule für Technik und Wirtschaft des Saarlandes
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - mehrjährige Erfahrung
+    languages:
+    - Französisch (Pflicht)
+    level: Master
+    deadline: '2026-12-30'
+    evidence:
+      Master/Staatsexamen: eutschland anerkanntes wissenschaftliches Hochschulstudium (Master oder Uni-Diplom) in Französisch und Deutsch als Fremd-/Zwei
+      Hochschulabschluss: Wirtschaftswissenschaften inklusive DFHI-Studiengängen auf Bachelor- und Masterniveau im Umfang von bis zu 16 SWS Selbständige
+    work:
+    - befristet
+    - Homeoffice
+    - Gleitzeit
+    - Anstellung
+    start: '2027-04-01'
+    term_months: 24
+    ad_language: de
+- title: Lehrkraft für Deutsch und kritische Medienanalyse
+  url: https://www.getbaito.com/de/job/lehrkraft-fuer-deutsch-modedesignschule-akademie-fuer-kommunikation-mannheim
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Heilbronn
+  area: daf
+  employer: Modedesignschule Akademie für Kommunikation Mannheim
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Lehramt/Lehrbefähigung
+    level: Master
+    evidence:
+      Master/Staatsexamen: sen und engagierten Teamspirit vorleben. Ihre Qualifikation Staatsexamen für das Lehramt Deutsch oder Master in Germanistik, Literat
+      Hochschulabschluss: Lehrkräften in beruflichen Schulen. Bewerber mit geeignetem Hochschulabschluss (Master-, Magister- oder Diplomstudium) steigen direkt in d
+      Lehramt/Lehrbefähigung: ige Dienstzeit beurlauben lassen. Lehrer werden - auch ohne Lehramtsstudium In Baden-Württemberg dient der Direkteinstieg als Sondermod
+    work:
+    - Honorar
+    hints:
+    - Einstieg möglich
+    hum_q: fits
+    ad_language: de
+- title: Lehrkraft für Deutsch-Einzelcoaching
+  url: https://www.getbaito.com/de/job/lehrkraefte-fuer-sprachfit-einzelcoaching-deutsch-wipa-gmbh-berlin
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Berlin
+  area: daf
+  employer: WIPA GmbH Berlin
+  details:
+    requirements:
+    - Unterrichtserfahrung
+    salary: 35 EUR/Stunde
+    work:
+    - Honorar
+    - Homeoffice
+    hints:
+    - Honorar
+    ad_language: de
+- title: Lehrkraft für Integrations- und Berufssprachkurse
+  url: https://www.getbaito.com/de/job/deutsch-als-zweitsprache-vhs-norderstedt
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Norderstedt
+  area: daf
+  employer: vhs Norderstedt
+  details:
+    requirements:
+    - BAMF-Zulassung
+    - Unterrichtserfahrung
+    salary: 45.760 € brutto / Jahr
+    evidence:
+      BAMF-Zulassung: eutsch- oder Fremdsprachenunterricht, besitzen jedoch keine BAMF-Zulassung, sprechen Sie uns trotzdem an. Gern werden wir mit Ihnen di
+    hints:
+    - BAMF-Zulassung?
+    ad_language: de
+- title: Lehrkraft für berufsbezogene Deutsch-Spezialkurse
+  url: https://www.getbaito.com/de/job/lehrkraft-fuer-berufsbezogene-deutschkurse-volkshochschule-mannheim
+  source: baito, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Mannheim
+  area: daf
+  employer: Volkshochschule Mannheim
+  details:
+    requirements:
+    - BAMF-Zulassung
+    evidence:
+      BAMF-Zulassung: n Sie Ihre vollständigen Unterlagen (Lebenslauf, Zeugnisse, BAMF-Zulassung) per E-Mail an [E-Mail ausgeblendet] .
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    ad_language: de
+- title: Lehrkraft für Deutsch am Aufbaugymnasium
+  url: https://www.getbaito.com/de/job/lehrkraft-fuer-deutsch-mwd-kolping-bildungsagentur-gemeinnuetzige-gmbh_1
+  source: baito, Deutsch als Zweitsprache
+  country: Deutschland
+  place: Sindelfingen
+  area: daf
+  employer: Kolping Bildungsagentur gemeinnützige GmbH
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: ls Lehrer/in mit 1. oder 2. Staatsexamen oder Abschluss als Bachelor, Master oder Diplom in einem relevanten Fach oder Unterrich
+    work:
+    - Anstellung
+    ad_language: de
+- title: Sprachlehrer:in für Berufssprachkurse
+  url: https://www.getbaito.com/de/job/sprachlehrerin-bsk-b2-kurs-mwd-auf-honorarbasis-gffb-ggmbh
+  source: baito, Deutsch als Zweitsprache
+  country: Deutschland
+  place: Frankfurt am Main
+  area: daf
+  employer: GFFB gGmbH
+  details:
+    salary: €43,92 pro UE
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    - BAMF-Zulassung?
+    start: '2027-01-18'
+    ad_language: de
+- title: Wissenschaftliche:r Mitarbeiter:in für Deutsch als Zweitsprache
+  url: https://www.getbaito.com/de/job/wissenschaftlicher-mitarbeiterin-mwd-deutsch-als-zweitsprache-justus-liebig-universitaet-giessen
+  source: baito, Deutsch als Zweitsprache
+  country: Deutschland
+  place: Gießen
+  area: daf
+  employer: Justus-Liebig-Universität Gießen
+  details:
+    requirements:
+    - Hochschulabschluss
+    - erste Erfahrung
+    level: Master
+    salary: TV-H E13
+    deadline: '2026-12-31'
+    evidence:
+      Hochschulabschluss: kationen und Kompetenzen Abgeschlossenes wissenschaftliches Hochschulstudium im Fach Deutsch oder einem vergleichbaren germanistischen S
+    work:
+    - befristet
+    - Gleitzeit
+    - Anstellung
+    hum_q: fits
+    start: '2027-04-01'
+    ad_language: de
+- title: Lehrkraft für Deutsch als Fremd- und Zweitsprache
+  url: https://www.getbaito.com/de/job/lehrkraefte-daz-daf-volkshochschule-mittleres-taubertal
+  source: baito, Erwachsenenbildung
+  country: Deutschland
+  place: Tauberbischofsheim
+  area: daf
+  employer: Volkshochschule Mittleres Taubertal
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Unterrichtserfahrung
+    level: Master
+    salary: 45.760 € brutto / Jahr
+    evidence:
+      Master/Staatsexamen: 'Sie bringen mit: Abgeschlossenes Hochschulstudium (B. A. / M.A. / Diplom) mit Fachbezug DaF Alternativ: Abgeschlossenes Hoc'
+      Hochschulabschluss: 'basis; 12-25 USt / Woche). Sie bringen mit: Abgeschlossenes Hochschulstudium (B. A. / M.A. / Diplom) mit Fachbezug DaF Alternativ: Abges'
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    hum_q: fits
+    ad_language: de
+- title: Pädagogische:r Mitarbeiter:in für kulturelle Bildung
+  url: https://www.getbaito.com/de/job/paedagogischen-mitarbeiterin-mwd-evangelische-bildungszentrum-bad-bederkesa
+  source: baito, Erwachsenenbildung
+  country: Deutschland
+  place: Geestland
+  area: education
+  employer: Evangelische Bildungszentrum Bad Bederkesa
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: 'arbeiter/in mit möglichst folgendem Profil: Abgeschlossenes Hochschulstudium oder vergleichbare Qualifikation in einem für den Arbeitsbe'
+    work:
+    - Anstellung
+    ad_language: de
+- title: Kursleitung für Fremdsprachen und Integrationskurse
+  url: https://www.getbaito.com/de/job/themenbereich-sprachen-fremdsprachen-deutsch-als-fremdsprache-integrationskursleitung-vhs-langenfeld
+  source: baito, Integrationskurs
+  country: Deutschland
+  place: Langenfeld (Rheinland)
+  area: daf
+  employer: vhs Langenfeld
+  details:
+    salary: 45.760 € brutto / Jahr
+    work:
+    - Homeoffice
+    hints:
+    - BAMF-Zulassung?
+    ad_language: de
+- title: Lehrkraft für Deutsch am bilingualen Gymnasium
+  url: https://www.getbaito.com/de/job/lehrkraft-mwd-bilinguales-gymnasium-am-hpc-fach-deutsch-fu-rheinmainneckar-ggmbh-fachschule-fuer-sozialpaedagogik
+  source: baito, Integrationskurs
+  country: Deutschland
+  place: Heidelberg
+  area: daf
+  employer: FU RheinMainNeckar gGmbH Fachschule fuer Sozialpaedagogik
+  details:
+    requirements:
+    - Master/Staatsexamen
+    level: Master
+    evidence:
+      Master/Staatsexamen: nem abgeschlossenen Lehramtsstudium idealerweise mit dem 2. Staatsexamen Interesse an der Entwicklung und Umsetzung neuer pädagogisc
+    work:
+    - Gleitzeit
+    ad_language: de
+- title: Lehrkraft für Integrations- und Alphabetisierungskurse
+  url: https://www.getbaito.com/de/job/lehrkraft-fuer-deutsch-als-fremd-zweitsprache-dafdaz-volkshochschule-mannheim
+  source: baito, Integrationskurs
+  country: Deutschland
+  place: Mannheim
+  area: daf
+  employer: Volkshochschule Mannheim
+  details:
+    requirements:
+    - BAMF-Zulassung
+    - Unterrichtserfahrung
+    evidence:
+      BAMF-Zulassung: ulassung als BAMF-Lehrkraft für Integrationskurse (IK) nach §15 IntV Unterrichtserfahrung im DaF/DaZ-Bereich Verlässlichkeit und
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    ad_language: de
+- title: Lehrkraft für Integrations- und Berufssprachkurse
+  url: https://www.getbaito.com/de/job/lehrkraft-mwd-fuer-integrations-und-berufssprachkurse-eisenach-sbh-nordost-gmbh
+  source: baito, Integrationskurs
+  country: Deutschland
+  place: Eisenach
+  area: daf
+  employer: SBH Nordost GmbH
+  details:
+    requirements:
+    - BAMF-Zulassung
+    evidence:
+      BAMF-Zulassung: 'gen mit: die entsprechend notwendige Qualifizierung und die Zulassungen des BAMF bzw. die Erfüllung der Voraussetzungen für die Zulassung al'
+    hints:
+    - BAMF-Zulassung?
+    start: '2027-01-02'
+    ad_language: de
+- title: Lehrkraft für Integrationskurse
+  url: https://www.getbaito.com/de/job/lehrkraft-wmd-fuer-integrationskurse-deutscher-kinderschutzbund-kreisverband-ostholstein-ev
+  source: baito, Integrationskurs
+  country: Deutschland
+  place: Eutin
+  area: daf
+  employer: Deutscher Kinderschutzbund Kreisverband Ostholstein e.V.
+  details:
+    requirements:
+    - Hochschulabschluss
+    - BAMF-Zulassung
+    - Unterrichtserfahrung
+    level: Bachelor
+    evidence:
+      Hochschulabschluss: Sie mit? BAMF-Zulassung als Lehrkraft in Integrationskursen Abgeschlossenes Studium bzw. entsprechende pädagogische Qualifikation gemäß BAMF-Vo
+      BAMF-Zulassung: der Qualitätssicherung des Unterrichts Was bringen Sie mit? BAMF-Zulassung als Lehrkraft in Integrationskursen Abgeschlossenes Studium
+    work:
+    - Gleitzeit
+    - Anstellung
+    hints:
+    - BAMF-Zulassung?
+    hum_q: fits
+    start: '2027-02-01'
+    ad_language: de
+- title: Sprachdozent:in für Erwachsenenbildung
+  url: https://www.getbaito.com/de/job/sprachdozentin-sprachdozent-vhs-langenhagen
+  source: baito, Linguistik
+  country: Deutschland
+  place: Langenhagen
+  area: education
+  employer: vhs Langenhagen
+  details:
+    salary: 45.760 € brutto / Jahr
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    ad_language: de
+- title: Studentische Hilfskraft für spanische Linguistik
+  url: https://www.getbaito.com/de/job/studentischer-beschaeftigter-im-fachgebiet-spanische-linguistik-dialektologie-soziolinguistik-register-informatik-humboldt-universitaet-zu-berlin
+  source: baito, Linguistik
+  country: Deutschland
+  place: Berlin
+  area: linguistics
+  employer: Humboldt-Universität zu Berlin
+  details:
+    requirements:
+    - Einschreibung nötig
+    languages:
+    - Englisch (von Vorteil)
+    - Spanisch (von Vorteil)
+    level: Praktikum/Studierende
+    salary: 15,08 € pro Stunde
+    deadline: '2027-01-06'
+    evidence:
+      Einschreibung nötig: die HU Bewerbungen mit Anschreiben, Lebenslauf, Zeugnissen, Immatrikulationsbescheinigung und Leistungsübersicht sind innerhalb der oben angegebenen
+    work:
+    - befristet
+    hints:
+    - Linguistik genannt
+    hum_q: fits
+    start: '2027-02-16'
+    ad_language: de
+- title: Studentische:r Beschäftigte:r für linguistische Forschung
+  url: https://www.getbaito.com/de/job/studentischer-beschaeftigter-im-fachgebiet-englische-sprachwissenschaft-empirie-humboldt-universitaet-zu-berlin
+  source: baito, Linguistik
+  country: Deutschland
+  place: Berlin
+  area: linguistics
+  employer: Humboldt-Universität zu Berlin
+  details:
+    languages:
+    - Englisch (von Vorteil)
+    level: Praktikum/Studierende
+    salary: 15,08 € pro Stunde
+    deadline: '2027-01-08'
+    work:
+    - befristet
+    hints:
+    - Einstieg möglich
+    hum_q: fits
+    start: '2027-04-01'
+    ad_language: de
+- title: Wissenschaftliche Fachkraft für germanistische Literatur- und Sprachgeschichte
+  url: https://www.getbaito.com/de/job/wissenschaftliche-r-mitarbeiter-in-mwd-technische-universitaet-chemnitz_3
+  source: baito, Linguistik
+  country: Deutschland
+  place: Chemnitz
+  area: humanities
+  employer: Technische Universität Chemnitz
+  details:
+    requirements:
+    - Master/Staatsexamen
+    level: Master
+    salary: TV-L E13
+    deadline: '2027-01-08'
+    evidence:
+      Master/Staatsexamen: 'ingen: Abgeschlossenes wissenschaftliches Hochschulstudium (Staatsexamen) im Bereich Lehramt Grundschule (Studiertes Fach Deutsch),'
+      Hochschulabschluss: 'aussetzungen mitbringen: Abgeschlossenes wissenschaftliches Hochschulstudium (Staatsexamen) im Bereich Lehramt Grundschule (Studiertes F'
+    work:
+    - befristet
+    - Anstellung
+    hum_q: fits
+    start: sofort
+    term_end: '2027-06-30'
+    ad_language: de
+- title: Wissenschaftliche:r Mitarbeiter:in für Anglistik
+  url: https://www.getbaito.com/de/job/wissenschaftliche-mitarbeiterin-wissenschaftlicher-mitarbeiter-mwd-philologisch-historische-fakultaet-universitaet-augsburg
+  source: baito, Linguistik
+  country: Deutschland
+  place: Augsburg
+  area: humanities
+  employer: Universität Augsburg
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    - Unterrichtserfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Master
+    salary: TV-L E13
+    deadline: '2027-01-11'
+    evidence:
+      Hochschulabschluss: lungsvoraussetzungen ein abgeschlossenes wissenschaftliches Hochschulstudium im Bereich Englische Linguistik oder vergleichbarer Diszipl
+      Deutsch muttersprachlich/C2: er Disziplinen hohe Kompetenz im Englischen sowie annähernd muttersprachliche Deutschkenntnisse (C1-C2) Die erforderliche Qualifikation ist in de
+    work:
+    - befristet
+    - Anstellung
+    hum_q: fits
+    start: '2027-04-01'
+    ad_language: de
+- title: Research and Teaching Associate für digitale Wirtschaftskommunikation
+  url: https://www.getbaito.com/de/job/2x-research-and-teaching-associate-wirtschaftsuniversitaet-wien_1
+  source: baito, Linguistik
+  country: Österreich
+  place: Wien
+  area: marketing
+  employer: Wirtschaftsuniversität Wien
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Unterrichtserfahrung
+    languages:
+    - Englisch (erwähnt)
+    level: Master
+    salary: €2,877.08
+    deadline: '2026-12-30'
+    weekly_hours: 30.0
+    evidence:
+      Master/Staatsexamen: 'ate your own professional network. What you have to offer A master’s degree: You hold a completed master’s degree in one of the'
+      Hochschulabschluss: 'own professional network. What you have to offer A master’s degree: You hold a completed master’s degree in one of the followi'
+    work:
+    - befristet
+    - Gleitzeit
+    hum_q: fits
+    start: '2027-03-01'
+    ad_language: en
+- title: Deutsch als Fremdsprache (DaF) SekI/II + beliebiges Beifach (iOLK) ab sofort oder zum 01.02.2027 / 01.08.2027
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/deutsch-als-fremdsprache-daf-seki-ii-beliebiges-beifach-iolk-ab-sofort-oder-zum-01022027-01082027
+  source: service.bund.de, Deutsch als Fremdsprache
+  place: San Salvador
+  area: daf
+  employer: Deutsche Schule San Salvador, El Salvador
+  details:
+    deadline: '2027-06-01'
+    work:
+    - befristet
+    - Anstellung
+    start: sofort
+- title: eine Lehrkraft für besondere Aufgaben Deutsch als Fremdsprache und Französisch (m/w/d), Kennziffer 122/26
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/eine-lehrkraft-fuer-besondere-aufgaben-deutsch-als-fremdsprache-und-franzoesisch-m-w-d-kennziffer-122-26
+  source: service.bund.de, Deutsch als Fremdsprache
+  place: Saarbrücken
+  area: daf
+  employer: Hochschule für Technik und Wirtschaft des Saarlandes
+  details:
+    deadline: '2026-12-30'
+    work:
+    - befristet
+    - Anstellung
+- title: Fachkraft (m/w/d) für Gemeinwesenarbeit (EG 9a TVöD, 19,5 h/W.)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/fachkraft-m-w-d-fuer-gemeinwesenarbeit-eg-9a-tvoed-195-h-w
+  source: service.bund.de, Geographie
+  place: Juist
+  area: geo_migration
+  employer: Inselgemeinde Juist
+  details:
+    deadline: '2026-12-21'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Kartograph/in (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/kartograph-in-m-w-d
+  source: service.bund.de, Geographie
+  place: Landshut
+  area: geo_data
+  employer: Regierung von Niederbayern
+  details:
+    deadline: '2027-01-17'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Sachbearbeiter Regionalplanung (m/w/d) mit der Wahrnehmung der Stellevertretung der Planungsstellenleitung
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/sachbearbeiter-regionalplanung-m-w-d-mit-der-wahrnehmung-der-stellevertretung-der-planungsstellenleitung
+  source: service.bund.de, Geographie
+  place: Teltow
+  area: geo_urban
+  employer: Regionale Planungsgemeinschaft Havelland-Fläming
+  details:
+    deadline: '2027-01-01'
+- title: Sachbearbeitung für die Bauleitplanung (w/m/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/sachbearbeitung-fuer-die-bauleitplanung-w-m-d
+  source: service.bund.de, Geographie
+  place: Hagen
+  area: geo_urban
+  employer: Stadt Hagen
+  details:
+    deadline: '2027-01-15'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Stadtplaner*in (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/stadtplanerin-m-w-d
+  source: service.bund.de, Geographie
+  place: Clausthal-Zellerfeld
+  area: geo_urban
+  employer: Berg- und Universitätsstadt Clausthal-Zellerfeld
+  details:
+    deadline: '2026-12-30'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Stadtplaner/in (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/stadtplaner-in-m-w-d
+  source: service.bund.de, Geographie
+  place: Delmenhorst
+  area: geo_urban
+  employer: Stadt Delmenhorst
+  details:
+    deadline: '2026-12-27'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Stadtplanung (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/stadtplanung-m-w-d
+  source: service.bund.de, Geographie
+  place: Bramsche
+  area: geo_urban
+  employer: Stadt Bramsche
+  details:
+    deadline: '2027-01-10'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Akademische*r Rat/Rätin (m/w/d) als Lehrkraft für besondere Aufgaben in der Historischen Sprachwissenschaft des Deutschen sowie der Älteren deutschen
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/akademischer-rat-raetin-m-w-d-als-lehrkraft-fuer-besondere-aufgaben-in-der-historischen-sprachwissenschaft-des-deutschen-sowie-der-aelteren-deutschen
+  source: service.bund.de, Germanistik
+  place: Mainz
+  area: linguistics
+  employer: Johannes Gutenberg-Universität Mainz
+  details:
+    deadline: '2027-01-15'
+    work:
+    - unbefristet
+    - Anstellung
+    hints:
+    - Linguistik genannt
+- title: wissenschaftliche/r / programmverantwortliche/r Mitarbeiter/in (m/w/d) im Fachbereich Fremdsprachen der VHS
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/wissenschaftliche-r-programmverantwortliche-r-mitarbeiter-in-m-w-d-im-fachbereich-fremdsprachen-der-vhs
+  source: service.bund.de, Germanistik
+  place: Krefeld
+  area: education
+  employer: Stadt Krefeld
+  details:
+    deadline: '2027-01-03'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Sachbearbeiter/in (w/m/d) für die interne Kommunikation - BSI-2026-160
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/sachbearbeiter-in-w-m-d-fuer-die-interne-kommunikation-bsi-2026-160
+  source: service.bund.de, Sprachwissenschaft
+  place: Bonn
+  area: marketing
+  employer: Bundesamt für Sicherheit in der Informationstechnik
+  details:
+    deadline: '2027-01-17'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Beigeordnete*r für Stadtentwicklung und Mobilität (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/beigeordneter-fuer-stadtentwicklung-und-mobilitaet-m-w-d
+  source: service.bund.de, Stadtentwicklung
+  place: Aachen
+  area: geo_urban
+  employer: Stadt Aachen
+  details:
+    deadline: '2027-01-24'
+    work:
+    - befristet
+    - Anstellung
+- title: Hauptsachbearbeiter (m/w/d) Kartografie / Geomatik
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/hauptsachbearbeiter-m-w-d-kartografie-geomatik
+  source: service.bund.de, Stadtentwicklung
+  place: Erfurt
+  area: geo_data
+  employer: Landeshauptstadt Erfurt
+  details:
+    deadline: '2027-01-31'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Koordination für nachhaltige Stadtentwicklung (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/koordination-fuer-nachhaltige-stadtentwicklung-m-w-d
+  source: service.bund.de, Stadtentwicklung
+  place: Witten
+  area: geo_urban
+  employer: Stadt Witten
+  details:
+    deadline: '2027-01-18'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Leiter (m/w/d) des Amtes für Bau und Stadtentwicklung der Stadt Bitterfeld-Wolfen
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/leiter-m-w-d-des-amtes-fuer-bau-und-stadtentwicklung-der-stadt-bitterfeld-wolfen
+  source: service.bund.de, Stadtentwicklung
+  place: Bitterfeld-Wolfen
+  area: geo_urban
+  employer: Stadt Bitterfeld-Wolfen
+  details:
+    deadline: '2027-01-15'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Sachbearbeiter Stadtplanung/klimaresiliente Stadtentwicklung (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/sachbearbeiter-stadtplanung-klimaresiliente-stadtentwicklung-m-w-d
+  source: service.bund.de, Stadtentwicklung
+  place: Bitterfeld-Wolfen
+  area: geo_urban
+  employer: Stadt Bitterfeld-Wolfen
+  details:
+    deadline: '2027-01-12'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Sachbearbeiter*in Stadtplanung (m/w/d)
+  url: https://service.bund.de/stellenangebote/stellenangebote-detail/sachbearbeiterin-stadtplanung-m-w-d
+  source: service.bund.de, Stadtentwicklung
+  place: Schleswig
+  area: geo_urban
+  employer: Stadt Schleswig
+  details:
+    deadline: '2027-01-04'
+    work:
+    - unbefristet
+    - Anstellung
+- title: Lehrer (m/w/d) Deutsch als Fremdsprache in Darmstadt
+  url: https://www.stellenanzeigen.de/job/lehrer-m-w-d-deutsch-als-fremdsprache-in-darmstadt-darmstadt-jim-451579/
+  source: stellenanzeigen.de, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Darmstadt
+  area: daf
+  employer: Schülerhilfe GmbH & Co. KG
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis nötig
+    level: Bachelor
+    salary: 2.000 €
+    deadline: '2027-11-14'
+    evidence:
+      Hochschulabschluss: 'rwendung der Sprache Das bringen Sie mit: Angefangenes oder abgeschlossenes Studium Deutsch als Fremdsprache oder in verwandten Studiengängen w'
+      Arbeitserlaubnis nötig: chwissen motivierend zu vermitteln Eine für die EU geltende Arbeitserlaubnis Noch Fragen? Dozentenmanagement@iq-lingua.de 0209 / 3606 39
+    work:
+    - Honorar
+    hum_q: fits
+    start: sofort
+    ad_language: de
+- title: Lehrkräfte (m/w/d) für Deutsch als Fremdsprache für die International Spring School for German Language and First Steps at TU Braunschweig (Honorarbasis)
+  url: https://www.stellenanzeigen.de/job/lehrkraefte-m-w-d-fuer-deutsch-als-fremdsprache-fuer-die-international-spring-school-for-german-language-and-first-steps-at-tu-braunschweig-honorarbasis-braunschweig-jim-449384/
+  source: stellenanzeigen.de, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Braunschweig
+  area: daf
+  employer: Technische Universität Braunschweig
+  details:
+    requirements:
+    - Hochschulabschluss
+    - DaF/DaZ-Qualifikation
+    - Unterrichtserfahrung
+    level: Bachelor
+    salary: 32€
+    deadline: '2027-11-14'
+    evidence:
+      Hochschulabschluss: inheiten unterrichtet werden. Der Lehrauftrag wird mit 32€ (Bachelorabschluss) bzw. 40€ (Masterabschluss) pro geleisteter Unterr
+      DaF/DaZ-Qualifikation: 'nalen Spring School auf den Niveaustufen A1 bis B2. Profil: Studium in Deutsch als Fremdsprache oder Germanistik (gerne Nebenfach/Zusatzstudium DaF) Unterr'
+    work:
+    - Honorar
+    hints:
+    - Honorar
+    hum_q: fits
+    ad_language: de
+- title: Manager Board & Executive Communications (m/w/d)
+  url: https://www.stellenanzeigen.de/job/manager-board-executive-communications-m-w-d-bad-friedrichshall-sde-138786/
+  source: stellenanzeigen.de, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Bad Friedrichshall
+  area: marketing
+  employer: Schwarz Digits
+  details:
+    requirements:
+    - mehrjährige Erfahrung
+    languages:
+    - Englisch (von Vorteil)
+    deadline: '2027-02-07'
+    ad_language: de
+- title: Neueröffnung! Lehrer (m/w/d) Deutsch als Fremdsprache in Hannover
+  url: https://www.stellenanzeigen.de/job/neueroeffnung-lehrer-m-w-d-deutsch-als-fremdsprache-in-hannover-hannover-jim-450629/
+  source: stellenanzeigen.de, Deutsch als Fremdsprache
+  country: Deutschland
+  place: Hannover
+  area: daf
+  employer: Schülerhilfe GmbH & Co. KG
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis nötig
+    level: Bachelor
+    salary: 2.000 €
+    deadline: '2027-11-14'
+    evidence:
+      Hochschulabschluss: 'rwendung der Sprache Das bringen Sie mit: Angefangenes oder abgeschlossenes Studium Deutsch als Fremdsprache oder in verwandten Studiengängen w'
+      Arbeitserlaubnis nötig: 'chwissen motivierend zu vermitteln Eine für die EU geltende Arbeitserlaubnis Noch Fragen? Ihr Ansprechpartner: iQ Lingua Dozentenmanagem'
+    work:
+    - Honorar
+    hum_q: fits
+    start: sofort
+    ad_language: de
+- title: Performance Marketing Manager*in (m/w/d) bei der Münchner Verlagsgruppe
+  url: https://www.stellenanzeigen.de/job/performance-marketing-manager-in-m-w-d-bei-der-muenchner-verlagsgruppe-muenchen-yf-54658/
+  source: stellenanzeigen.de, Lektorat
+  country: Deutschland
+  place: München
+  area: marketing
+  employer: Münchner Verlagsgruppe GmbH
+  details:
+    requirements:
+    - 3 Jahre Erfahrung
+    deadline: '2027-01-18'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    start: sofort
+    ad_language: de
+- title: Volontär:in (m/w/d) im Projektmanagement und Lektorat gesucht, Leipzig
+  url: https://www.stellenanzeigen.de/job/volontaer-in-m-w-d-im-projektmanagement-und-lektorat-gesucht-leipzig-leipzig-jim-451930/
+  source: stellenanzeigen.de, Lektorat
+  country: Deutschland
+  place: Leipzig
+  area: humanities
+  employer: Landesverband Nord e. V.
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - erste Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Master
+    deadline: '2027-11-14'
+    weekly_hours: 40.0
+    evidence:
+      Master/Staatsexamen: enabschluss in einem geisteswissenschaftlichen Studienfach (Master), vorzugsweise in Kunstgeschichte Sehr sicherer Umgang mit
+      Hochschulabschluss: 'und Akquise Ihre Kompetenzen und Leidenschaften: Sehr guter Studienabschluss in einem geisteswissenschaftlichen Studienfach (Master), vo'
+    hum_q: general
+    start: '2027-01-01'
+    ad_language: de
+- title: Online-Redakteur (m/w/d)
+  url: https://www.stellenanzeigen.de/job/online-redakteur-m-w-d-pforzheim-sde-132488/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: Pforzheim
+  area: humanities
+  employer: J. Esslinger GmbH & Co. KG
+  details:
+    deadline: '2027-01-05'
+    work:
+    - Gleitzeit
+    - unbefristet
+    start: sofort
+    ad_language: de
+- title: Online-Redakteur Landleben & Landwirtschaft (m/w/d)
+  url: https://www.stellenanzeigen.de/job/online-redakteur-landleben-landwirtschaft-m-w-d-muenchen-yf-55899/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: München
+  area: humanities
+  employer: IPPEN.MEDIA
+  details:
+    deadline: '2027-02-13'
+    start: sofort
+    ad_language: de
+- title: PR-Redakteur (m/w/d)
+  url: https://www.stellenanzeigen.de/job/pr-redakteur-m-w-d-nordhorn-16428433/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: Nordhorn
+  area: humanities
+  employer: Grafschafter Nachrichten GmbH
+  details:
+    deadline: '2026-12-27'
+    start: sofort
+    ad_language: de
+- title: Redakteur Wassersport (Print & Digital) - Schwerpunkt Superyachten (m/w/d)
+  url: https://www.stellenanzeigen.de/job/redakteur-wassersport-print-digital-schwerpunkt-superyachten-m-w-d-hamburg-sde-138014/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: Hamburg
+  area: humanities
+  employer: Klambt Programmzeitschriften GmbH
+  details:
+    languages:
+    - Englisch (von Vorteil)
+    deadline: '2027-02-01'
+    weekly_hours: 38.0
+    start: sofort
+    ad_language: de
+- title: Referent Online-Redaktion (m/w/d)
+  url: https://www.stellenanzeigen.de/job/referent-online-redaktion-m-w-d-duisburg-sde-140074/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: Duisburg
+  area: humanities
+  employer: Landessportbund Nordrhein-Westfalen e.V.
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    salary: TVöD-VKA E11
+    deadline: '2027-02-15'
+    weekly_hours: 39.0
+    evidence:
+      Hochschulabschluss: ne Mitarbeit in Projekten Qualifikationen & Fähigkeiten Ein abgeschlossenes Studium im Bereich der Medienwissenschaften, Kommunikationswissensc
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - Anstellung
+    start: sofort
+    ad_language: de
+- title: Social Media-Redakteur*in (m/w/d)
+  url: https://www.stellenanzeigen.de/job/social-media-redakteur-in-m-w-d-aachen-sde-139915/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: Aachen
+  area: humanities
+  employer: missio e.V. Internationales kath. Missionswerk
+  details:
+    requirements:
+    - Hochschulabschluss
+    languages:
+    - Englisch (von Vorteil)
+    - Französisch (von Vorteil)
+    level: Bachelor
+    deadline: '2027-01-15'
+    evidence:
+      Hochschulabschluss: 'er Social-Media-Strategie Wir erwarten: Ein abgeschlossenes Bachelorstudium im Bereich Kommunikation, Mediendesign, Marketing od'
+    work:
+    - Homeoffice
+    - unbefristet
+    hum_q: general
+    start: '2027-02-01'
+    ad_language: de
+- title: Technischer Redakteur (gn)
+  url: https://www.stellenanzeigen.de/job/technischer-redakteur-gn-wetzlar-sde-129826/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: Wetzlar
+  area: techwriting
+  employer: OCULUS Optikgeräte GmbH
+  details:
+    requirements:
+    - mehrjährige Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    deadline: '2026-12-28'
+    work:
+    - Homeoffice
+    - Gleitzeit
+    start: sofort
+    ad_language: de
+- title: Volontär Redaktion (m/w/d)
+  url: https://www.stellenanzeigen.de/job/volontaer-redaktion-m-w-d-ebersberg-16428106/
+  source: stellenanzeigen.de, Redaktion in Stuttgart
+  country: Deutschland
+  place: Ebersberg
+  area: humanities
+  employer: Merkur tz MEDIA - eine Marke der Zeitungsverlag Oberbayern GmbH & Co. KG
+  details:
+    deadline: '2027-01-20'
+    ad_language: de
+- title: Leitung der Stabstelle Wirtschaftsförderung, Innenstadtentwicklung und Stadtmarketing (m/w/d)
+  url: https://www.stellenanzeigen.de/job/leitung-der-stabstelle-wirtschaftsfoerderung-innenstadtentwicklung-und-stadtmarketing-m-w-d-walldorf-16429061/
+  source: stellenanzeigen.de, Stadtentwicklung in Berlin
+  country: Deutschland
+  place: Walldorf
+  area: geo_urban
+  employer: Stadtverwaltung Walldorf
+  details:
+    salary: TVöD E12
+    deadline: '2027-01-18'
+    work:
+    - unbefristet
+    - Anstellung
+    start: sofort
+    ad_language: de
+- title: Stadtplaner / Architekt für die Flächennutzungsplanung (m/w/d)
+  url: https://www.stellenanzeigen.de/job/stadtplaner-architekt-fuer-die-flaechennutzungsplanung-m-w-d-wolfsburg-sde-139177/
+  source: stellenanzeigen.de, Stadtplanung in Berlin
+  country: Deutschland
+  place: Wolfsburg
+  area: geo_urban
+  employer: Stadtverwaltung Wolfsburg
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Lehramt/Lehrbefähigung
+    - Deutsch muttersprachlich/C2
+    - 3 Jahre Erfahrung
+    level: Bachelor
+    salary: TVöD-VKA E12
+    deadline: '2027-01-15'
+    evidence:
+      Hochschulabschluss: 'eichnet dich aus: QUALIFIKATION Du hast ein abgeschlossenes Hochschulstudium in den Fachrichtungen Stadtplanung bzw. Raumplanung oder Ar'
+      Lehramt/Lehrbefähigung: ten, beispielsweise Geographie, oder ein abgeschlossenes Baureferendariat in der Fachrichtung „Technische Dienste“ (Städtebau). Die S
+      Deutsch muttersprachlich/C2: gsrecht. SPRACH- & KOMMUNIKATIONSKOMPETENZ Du verfügst über Deutschkenntnisse auf dem Level C2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen u
+    work:
+    - Homeoffice
+    - Gleitzeit
+    - unbefristet
+    - Anstellung
+    ad_language: de
+- title: Prüfende
+  url: https://www.goethe.de/ins/dz/de/ueb/kar/sld.html
+  source: Goethe-Institut Algerien
+  country: Algerien
+  area: daf
+  seen: '2026-12-18'
+- title: DaF-Honorarlehrer/Honorarlehrerin
+  url: https://www.goethe.de/ins/bd/de/ueb/kar/455.html
+  source: Goethe-Institut Bangladesch
+  country: Bangladesch
+  area: daf
+  seen: '2026-12-18'
+- title: Lehrkräfte (PDF, 102 KB)
+  url: https://www.goethe.de/resources/files/pdf79/Lehrkrfte_gesucht.pdf
+  source: Goethe-Institut Deutschland
+  area: daf
+  seen: '2026-12-18'
+- title: Honorarlehrkraft
+  url: https://www.goethe.de/ins/rw/de/ueb/kar/stellenausschreibung-sprache.html
+  source: Goethe-Institut Ruanda
+  country: Ruanda
+  area: daf
+  seen: '2026-12-18'
+- title: Honorarlehrkräfte
+  url: https://www.goethe.de/ins/rw/de/ueb/kar/hnl.html
+  source: Goethe-Institut Ruanda
+  country: Ruanda
+  area: daf
+  seen: '2026-12-18'
+- title: Prüfer und Prüferinnen auf Honorarbasis
+  url: https://www.goethe.de/ins/rw/de/ueb/kar/pph.html
+  source: Goethe-Institut Ruanda
+  country: Ruanda
+  area: daf
+  seen: '2026-12-18'
+- title: Honorarlehrkräfte
+  url: https://www.goethe.de/ins/sk/de/ueb/kar.html#honorarlehrkr-fte
+  source: Goethe-Institut Slowakische Republik
+  country: Slowakische Republik
+  area: daf
+  seen: '2026-12-18'
+- title: Kalender für Deutschlehrkräfte
+  url: https://www.goethe.de/ins/us/de/sta/de/unt/kal.cfm
+  source: Goethe-Institut USA
+  country: USA
+  place: USA
+  area: daf
+  seen: '2026-12-18'
+- title: Spezialist/-in (m/w/d) Willkommenscoach, Goethe-Institut
+  url: https://www.goethe.de/de/kar/ovr/jpd.cfm?job_id=12387
+  source: Goethe-Institut Deutschland
+  country: Deutschland
+  place: München
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    salary: TVöD E9c
+    deadline: '2026-12-21'
+    weekly_hours: 19.5
+  seen: '2026-12-14'
+- title: Honorarlehrkraft am Goethe-Institut Sydney
+  url: https://www.goethe.de/ins/au/de/ueb/kar/german-teacher-sydney.html
+  source: Goethe-Institut Australien
+  country: Australien
+  place: Sydney
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    - Unterrichtserfahrung
+    - Arbeitserlaubnis vor Ort nötig
+    level: Bachelor
+  seen: '2026-12-14'
+- title: Leitung Bibliothek, Literatur & Digitales (m/w/d) am Goethe-Institut Bulgarien
+  url: https://www.goethe.de/ins/bg/de/ueb/kar/---.html
+  source: Goethe-Institut Bulgarien
+  country: Bulgarien
+  place: Sofia
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - mehrjährige Erfahrung
+    languages:
+    - Englisch (Pflicht)
+    level: Bachelor
+    deadline: '2026-12-21'
+  seen: '2026-12-14'
+- title: Assistenz Firmenkurse am Goethe-Institut Burkina Faso
+  url: https://www.goethe.de/resources/files/pdf360/ausschreibung-firmenkurse-11.pdf
+  source: Goethe-Institut Burkina Faso
+  country: Burkina Faso
+  area: daf
+  seen: '2026-12-14'
+- title: Aushilfe Sprachkurse am Goethe-Institut Bandung
+  url: https://www.goethe.de/ins/id/de/ueb/kar/spr.html
+  source: Goethe-Institut Indonesien
+  country: Indonesien
+  place: Bandung
+  area: daf
+  details:
+    requirements:
+    - erste Erfahrung
+    languages:
+    - Englisch (von Vorteil)
+    deadline: '2026-12-04'
+    weekly_hours: 20.0
+  seen: '2026-12-14'
+- title: Referent/in Prüfungssicherheit in der Region Europa II am Goethe-Institut Rom
+  url: https://www.goethe.de/ins/it/de/ueb/kar/rps.html
+  source: Goethe-Institut Italien
+  country: Italien
+  place: Rom
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - DaF/DaZ-Qualifikation
+    - EU-Bürger zugelassen
+    languages:
+    - Englisch (C2, Pflicht)
+    level: Bachelor
+    deadline: '2027-01-15'
+  seen: '2026-12-14'
+- title: Koordinatorin/Koordinator Bibliothek am Goethe-Institut Japan
+  url: https://www.goethe.de/resources/files/pdf360/stellenausschreibung-bibliothek-de.pdf
+  source: Goethe-Institut Japan
+  country: Japan
+  area: daf
+  seen: '2026-12-14'
+- title: Assistent in der Sprachabteilung am Goethe-Institut Kenia
+  url: https://www.goethe.de/ins/ke/de/ueb/kar/assistent-in-der-sprachabteilu.html
+  source: Goethe-Institut Kenia
+  country: Kenia
+  place: Nairobi
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    level: Bachelor
+    deadline: '2026-12-07'
+  seen: '2026-12-14'
+- title: Deutschlehrkräfte am Goethe-Institut Kolumbien
+  url: https://www.goethe.de/ins/co/de/ueb/kar/lhk.html
+  source: Goethe-Institut Kolumbien
+  country: Kolumbien
+  place: Bogotá
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    - Unterrichtserfahrung
+    - Arbeitserlaubnis vor Ort nötig
+    level: Bachelor
+  seen: '2026-12-14'
+- title: Aushilfen Sprachabteilung am Goethe-Institut Korea
+  url: https://www.goethe.de/ins/kr/de/uun/kar/ausaus.html
+  source: Goethe-Institut Südkorea
+  country: Südkorea
+  area: daf
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Deutsch muttersprachlich/C2
+    - Arbeitserlaubnis vor Ort nötig
+    languages:
+    - Koreanisch (A1, erwähnt)
+    level: Master
+  seen: '2026-12-14'
+- title: Koordination Programme, Bibliothek & Kommunikation am Goethe-Institut Malaysia
+  url: https://www.goethe.de/resources/files/pdf359/job-vacancy-koordination-programme-bibliothek--kommunikation.pdf
+  source: Goethe-Institut Malaysia
+  country: Malaysia
+  area: daf
+  seen: '2026-12-14'
+- title: Ausbildung zur Lehrkraft für Deutsch als Fremdsprache (Grünes Diplom) am Goethe-Institut Myanmar
+  url: https://www.goethe.de/ins/mm/de/ueb/kar/ldf.html
+  source: Goethe-Institut Myanmar
+  country: Myanmar
+  place: Yangon
+  area: daf
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - Lehramt/Lehrbefähigung
+    - Grünes Diplom
+    level: Master
+  seen: '2026-12-14'
+- title: Administrative Officer for Language Courses and Examinations, Goethe-Institut Nigeria
+  url: https://www.goethe.de/ins/ng/en/ueb/kar/language.html
+  source: Goethe-Institut Nigeria
+  country: Nigeria
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis vor Ort nötig
+    languages:
+    - Englisch (Pflicht)
+    level: Bachelor
+    deadline: '2026-12-06'
+  seen: '2026-12-14'
+- title: Sachbearbeitung (m/w/d) Prüfungen am Goethe-Institut Philippinen
+  url: https://www.goethe.de/resources/files/pdf360/202609_ausschreibung_sbo-pruefungen_gi-philippinen.pdf
+  source: Goethe-Institut Philippinen
+  country: Philippinen
+  area: daf
+  seen: '2026-12-14'
+- title: Sachbearbeitung im Sprachkursbüro am Goethe-Institut Warschau
+  url: https://www.goethe.de/resources/files/pdf360/externe-v31.pdf
+  source: Goethe-Institut Polen
+  country: Polen
+  place: Warschau
+  area: daf
+  seen: '2026-12-14'
+- title: DaF-Lehrkräfte am Goethe-Institut Rumänien
+  url: https://www.goethe.de/ins/ro/de/ueb/kar/hlk.html
+  source: Goethe-Institut Rumänien
+  country: Rumänien
+  area: daf
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - DaF/DaZ-Qualifikation
+    - Grünes Diplom
+    - Deutsch muttersprachlich/C2
+    level: Master
+  seen: '2026-12-14'
+- title: Deutschlehrer/in am Goethe-Institut Slowakei
+  url: https://www.goethe.de/resources/files/docx6/hlk-ausschreibung_20.5.2026.docx
+  source: Goethe-Institut Slowakei
+  country: Slowakei
+  area: daf
+  seen: '2026-12-14'
+- title: Sachbearbeiter/-in Sprachkurs- und Prüfungsbüro am Goethe-Institut Madrid
+  url: https://www.goethe.de/ins/es/de/sta/mad/ueb/kar/spk.html
+  source: Goethe-Institut Spanien
+  country: Spanien
+  place: Madrid
+  area: daf
+  details:
+    requirements:
+    - Deutsch muttersprachlich/C2
+    - EU-Bürger zugelassen
+    languages:
+    - Spanisch (C1, erwähnt)
+    deadline: '2026-12-14'
+    weekly_hours: 30.0
+  seen: '2026-12-14'
+- title: Beauftragte/r für Bildungskooperation Deutsch (BKD) am Goethe-Institut Madrid
+  url: https://www.goethe.de/ins/es/de/sta/mad/ueb/kar/beauftragtebeauftragter-fuer-b.html
+  source: Goethe-Institut Spanien
+  country: Spanien
+  place: Madrid
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Deutsch muttersprachlich/C2
+    - EU-Bürger zugelassen
+    languages:
+    - Spanisch (erwähnt)
+    - Englisch (C2, erwähnt)
+    level: Bachelor
+    deadline: '2027-01-07'
+    weekly_hours: 40.0
+  seen: '2026-12-14'
+- title: Mitarbeiter*in für die Sprachabteilung am Goethe-Institut Südafrika
+  url: https://www.goethe.de/ins/za/de/ueb/kar/msa.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  place: Johannesburg
+  area: daf
+  details:
+    requirements:
+    - Deutsch muttersprachlich/C2
+    - Arbeitserlaubnis vor Ort nötig
+    languages:
+    - Englisch (von Vorteil)
+    - Portugiesisch (von Vorteil)
+    deadline: '2027-01-31'
+    weekly_hours: 40.0
+  seen: '2026-12-14'
+- title: Beauftragte*r Prüfungssicherheit am Goethe-Institut Südafrika
+  url: https://www.goethe.de/ins/za/de/ueb/kar/bpr.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  place: Johannesburg
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - DaF/DaZ-Qualifikation
+    - Arbeitserlaubnis vor Ort nötig
+    languages:
+    - Englisch (C1, von Vorteil)
+    level: Bachelor
+    deadline: '2027-01-31'
+    weekly_hours: 40.0
+  seen: '2026-12-14'
+- title: Aushilfe (m/w/d) für Motivationsprogramme und Netzwerkarbeit (BKD) am Goethe-Institut Südafrika
+  url: https://www.goethe.de/ins/za/de/ueb/kar/aushilfe-mwd-fuer-motivatio.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  place: Johannesburg
+  area: daf
+  details:
+    requirements:
+    - erste Erfahrung
+    languages:
+    - Englisch (B2, von Vorteil)
+    weekly_hours: 40.0
+  seen: '2026-12-14'
+- title: Aushilfe (m/w/d) für Lehrkräftefortbildungen (BKD) am Goethe-Institut Südafrika
+  url: https://www.goethe.de/ins/za/en/ueb/kar/aushilfe-mwd-fuer-lehrkraeft.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  place: Johannesburg
+  area: daf
+  details:
+    requirements:
+    - erste Erfahrung
+    - Arbeitserlaubnis vor Ort nötig
+    languages:
+    - Englisch (B2, von Vorteil)
+    weekly_hours: 40.0
+  seen: '2026-12-14'
+- title: Sachbearbeitung auf Honorarbasis in der Sprachabteilung am Goethe-Institut Südafrika
+  url: https://www.goethe.de/ins/za/de/ueb/kar/hon.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis vor Ort nötig
+    languages:
+    - Englisch (B1, Pflicht)
+    level: Bachelor
+    weekly_hours: 40.0
+  seen: '2026-12-14'
+- title: Aushilfe (m/w/d) am Goethe-Institut Taipei
+  url: https://www.goethe.de/ins/tw/de/ueb/kar/aus.html
+  source: Goethe-Institut Taiwan
+  country: Taiwan
+  place: Taipei
+  area: daf
+  details:
+    requirements:
+    - Deutsch muttersprachlich/C2
+    - Arbeitserlaubnis vor Ort nötig
+    languages:
+    - Chinesisch (B1, Pflicht)
+    deadline: '2026-11-30'
+  seen: '2026-12-14'
+- title: Leitung der Sprachabteilung am Goethe-Institut Tansania
+  url: https://www.goethe.de/ins/ts/de/ueb/stellenausschreibung.html
+  source: Goethe-Institut Tansania
+  country: Tansania
+  place: Daressalam
+  area: daf
+  details:
+    requirements:
+    - Master/Staatsexamen
+    - DaF/DaZ-Qualifikation
+    - Grünes Diplom
+    level: Master
+    deadline: '2026-12-15'
+  seen: '2026-12-14'
+- title: Volontariat im Goethe-Institut Usbekistan
+  url: https://www.goethe.de/ins/uz/de/ueb/kar/vol.html
+  source: Goethe-Institut Usbekistan
+  country: Usbekistan
+  area: daf
+  details:
+    level: Praktikum/Studierende
+    requirements: []
+  seen: '2026-12-14'
+- title: Qualifizierte Lehrkraft auf Honorarbasis am Goethe-Institut Kairo
+  url: https://www.goethe.de/ins/eg/de/sta/kai/ueb/kar/klr.html
+  source: Goethe-Institut Ägypten
+  country: Ägypten
+  place: Kairo
+  area: daf
+  details:
+    languages:
+    - Arabisch (B1, von Vorteil)
+    requirements: []
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Dhaka'
+  url: https://www.goethe.de/ins/bd/de/ueb/kar/grd.html
+  source: Goethe-Institut Bangladesch
+  country: Bangladesch
+  place: Dhaka
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis vor Ort nötig
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Bulgarien'
+  url: https://www.goethe.de/ins/bg/de/spr/unt/for/gia/grd.html
+  source: Goethe-Institut Bulgarien
+  country: Bulgarien
+  area: daf
+  details:
+    deadline: '2027-01-15'
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Côte d''Ivoire (regional, 2027–2028)'
+  url: https://www.goethe.de/ins/ci/fr/ueb/kar/grunesdiplom27.html
+  source: Goethe-Institut Côte d'Ivoire
+  country: Côte d'Ivoire
+  place: Abidjan
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    deadline: '2026-11-30'
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Großbritannien'
+  url: https://www.goethe.de/ins/gb/de/ueb/kar/gdn.html
+  source: Goethe-Institut Großbritannien
+  country: Großbritannien
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis vor Ort nötig
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Indonesien'
+  url: https://www.goethe.de/ins/id/de/ueb/kar/gdi.html
+  source: Goethe-Institut Indonesien
+  country: Indonesien
+  place: Jakarta
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis vor Ort nötig
+    deadline: '2027-02-11'
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Malaysia'
+  url: https://www.goethe.de/ins/my/de/ueb/kar/gdi.html
+  source: Goethe-Institut Malaysia
+  country: Malaysia
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Rumänien'
+  url: https://www.goethe.de/ins/ro/de/ueb/kar/gd.html
+  source: Goethe-Institut Rumänien
+  country: Rumänien
+  place: Bukarest
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Türkei'
+  url: https://www.goethe.de/ins/tr/de/spr/unt/gdp.html
+  source: Goethe-Institut Türkei
+  country: Türkei
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis vor Ort nötig
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Südafrika (2026–2028)'
+  url: https://www.goethe.de/ins/za/de/ueb/kar/gru.html
+  source: Goethe-Institut Südafrika
+  country: Südafrika
+  place: Johannesburg
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+    - Arbeitserlaubnis vor Ort nötig
+    deadline: '2026-08-21'
+  seen: '2026-12-14'
+- title: 'Grünes Diplom: Ausbildung zur DaF-Lehrkraft am Goethe-Institut Ägypten'
+  url: https://www.goethe.de/ins/eg/de/spr/unt/for/gia/gdi.html
+  source: Goethe-Institut Ägypten
+  country: Ägypten
+  place: Kairo
+  area: daf
+  details:
+    requirements:
+    - Hochschulabschluss
+  seen: '2026-12-14'
