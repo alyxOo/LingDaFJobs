@@ -1,0 +1,28 @@
+HSS Job Finder: project setup and usage notes
+
+What this file is
+  Personal notes for the owner of this project: what the folders are for, how to run the local script,
+  and how to reuse the code as a new project. It is not a manual for visitors of the website.
+
+What the project does
+  HSS Job Finder collects job postings for linguistics and German as a foreign language (DaF) and, as a second
+  field, for cultural geography with a focus on Berlin. GitHub runs it every day and publishes the results
+  as a web page. A local script reads the sites that GitHub cannot reach.
+
+Folders
+  .git      Git data: the current state and the link to GitHub. Do not delete it, or updates stop working.
+  .github   Workflow for the daily run on GitHub and for the website.
+  tests     Automatic checks of the code. Not needed to run the script.
+
+Script on your own computer
+  Start ./fetch_jobs.sh, then choose the sources: 1 Goethe, 2 DAAD, 3 KULTweet, 4 other pages,
+  5 cultural geography Berlin.
+  Digits with or without spaces ("234"), Enter alone = all.
+  At start the script fetches the latest version from GitHub by itself.
+
+Using it as a new project
+  1. Copy the project folder, but without the .git folder.
+  2. In the new folder run git init, then create a new repository on GitHub and push.
+  3. Keep .github, so the daily run works there too.
+  4. Turn on once: Settings > Pages > Source: GitHub Actions. Otherwise the website is not published.
+  5. Check under Settings > Actions that workflows are allowed.
